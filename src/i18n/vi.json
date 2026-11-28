@@ -14,8 +14,7 @@
     "details": "XEM CHI TIẾT",
     "findStore": "Tìm cửa hàng",
     "help": "Trợ giúp",
-    "login": "Đăng nhập",
-    "signup": "Đăng ký"
+    "account": "Tài khoản"
   },
   "nav": {
     "primaryLabel": "Điều hướng chính",
@@ -62,7 +61,13 @@
     "addWishlist": "Lưu vào yêu thích",
     "removeWishlist": "Xóa khỏi yêu thích"
   },
+  "newWeek": {
+    "heading": "Mới Trong Tuần",
+    "subtitle": "Khám phá những thiết kế mới nhất, phom dáng tươi mới và xu hướng dẫn đầu hôm nay.",
+    "cta": "KHÁM PHÁ BỘ SƯU TẬP"
+  },
   "editorial": {
+    "heading": "Dấu Ấn Vượt Thời Gian",
     "pilgrimTitle": "Pilgrim Favorites",
     "pilgrimDesc": "Khám phá Áo thun, Sweatshirt & hơn thế nữa.",
     "chooseTitle": "Choose Yourself",
@@ -77,21 +82,54 @@
     "subtitle": "Cách chúng tôi mang đến những thiết kế chất lượng cao với tác động môi trường tối thiểu.",
     "cta": "SỨ MỆNH CỦA CHÚNG TÔI"
   },
+  "guarantees": {
+    "madeTitle": "May Đo Riêng",
+    "madeDesc": "Chế tác tinh xảo theo yêu cầu, tôn trọn phong cách cá nhân.",
+    "deliveryTitle": "Giao Hàng Miễn Phí",
+    "deliveryDesc": "Miễn phí vận chuyển cho mọi đơn hàng, không yêu cầu giá trị tối thiểu.",
+    "resizeTitle": "Chỉnh Sửa Miễn Phí",
+    "resizeDesc": "Hỗ trợ chỉnh sửa kích cỡ miễn phí cho độ vừa vặn hoàn hảo."
+  },
+  "services": {
+    "heading": "Dịch Vụ Của Chúng Tôi",
+    "personalizationTitle": "Cá Nhân Hóa",
+    "personalizationDesc": "Dập nổi chữ viết tắt tinh tế trên túi xách, hành lý, thắt lưng, phụ kiện da và dòng phụ kiện thú cưng để tạo nên dấu ấn độc bản.",
+    "personalizationCta": "KHÁM PHÁ BỘ SƯU TẬP",
+    "packagingTitle": "Đóng Gói Cao Cấp",
+    "packagingDesc": "Lựa chọn giữa túi vải tote độc quyền trực tuyến hoặc túi mua sắm boutique để hoàn thiện món quà của bạn.",
+    "packagingCta": "KHÁM PHÁ BAO BÌ LOGO",
+    "collectTitle": "Nhận Tại Cửa Hàng",
+    "collectDesc": "Đặt hàng trực tuyến hôm nay và nhận sản phẩm tại boutique FashionFable gần nhất kèm tư vấn phong cách miễn phí.",
+    "collectCta": "KHÁM PHÁ NGAY"
+  },
   "footer": {
-    "about": "Đồ len tinh xảo, phom dáng chuẩn mực và sợi tự nhiên truy xuất nguồn gốc cho trải nghiệm xa xỉ bền vững mỗi ngày.",
-    "shopHeading": "MUA SẮM",
-    "careHeading": "CHĂM SÓC KHÁCH HÀNG",
-    "newsletterHeading": "ĐĂNG KÝ BẢN TIN",
-    "newsletterDesc": "Nhận thông tin bộ sưu tập mới, lookbook theo mùa và lời mời sự kiện riêng tư.",
-    "newsletterPlaceholder": "Nhập email của bạn",
-    "newsletterBtn": "ĐĂNG KÝ",
+    "newsletterHeading": "Bạn đã cập nhật chưa?",
+    "newsletterDesc": "Nhận ưu đãi 20% cho đơn hàng đầu tiên.",
+    "newsletterPlaceholder": "Địa chỉ email",
+    "newsletterBtn": "Đăng ký nhận bản tin",
     "newsletterInvalid": "Vui lòng nhập địa chỉ email hợp lệ.",
     "newsletterSuccess": "Cảm ơn bạn đã đăng ký nhận tin từ FashionFable.",
-    "shipping": "Vận chuyển & Giao nhận",
-    "returns": "Đổi trả & Hoàn tiền",
-    "sustainability": "Phát triển bền vững",
-    "contact": "Liên hệ Atelier",
-    "copyright": "© 2026 FashionFable. Bảo lưu mọi quyền."
+    "serviceHeading": "Dịch Vụ Khách Hàng",
+    "giftCards": "Thẻ Quà Tặng",
+    "myAccount": "Tài Khoản Của Tôi",
+    "policies": "Chính Sách",
+    "ordersShipping": "Đơn Hàng & Vận Chuyển",
+    "returnsExchanges": "Đổi Trả & Hoàn Tiền",
+    "contactUs": "Liên Hệ",
+    "companyHeading": "Thương Hiệu",
+    "aboutBrand": "Về FashionFable",
+    "news": "Tin Tức",
+    "careers": "Tuyển Dụng",
+    "investors": "Nhà Đầu Tư",
+    "purpose": "Mục Tiêu",
+    "sustainability": "Phát Triển Bền Vững",
+    "helpHeading": "Trợ Giúp",
+    "getHelp": "Nhận Hỗ Trợ",
+    "store": "Cửa Hàng",
+    "faqs": "Câu Hỏi Thường Gặp",
+    "paymentOptions": "Phương Thức Thanh Toán",
+    "copyright": "© 2024 FashionFable. Bảo lưu mọi quyền.",
+    "credit": "Thiết kế lấy cảm hứng từ FashionFable Atelier"
   },
   "modal": {
     "close": "Đóng",
@@ -147,19 +185,96 @@
       "b2": "Bảo quản: Giặt tay nước lạnh hoặc giặt khô sinh thái cho len cashmere.",
       "b3": "Hỗ trợ tư vấn trực tiếp: Thứ 2–CN, 9:00–20:00."
     },
-    "login": {
-      "title": "Đăng Nhập Thành Viên",
-      "body": "Truy cập danh sách yêu thích, lịch sử đơn hàng và lịch hẹn tư vấn riêng trong phiên trải nghiệm này.",
+    "account": {
+      "title": "Tài Khoản FashionFable",
+      "body": "Quản lý danh sách yêu thích, giỏ hàng và lịch hẹn tư vấn riêng trong phiên trải nghiệm này.",
       "b1": "Danh sách yêu thích và giỏ hàng được lưu tự động trên trình duyệt của bạn.",
-      "b2": "Xác thực tài khoản đầy đủ sẽ được tích hợp ở giai đoạn kết nối backend.",
-      "b3": "Cần hỗ trợ đơn hàng? Liên hệ bộ phận Chăm sóc Khách hàng bất cứ lúc nào."
+      "b2": "Thành viên Insider được ưu tiên xem trước 24 giờ các bộ sưu tập One-Off.",
+      "b3": "Tính năng đăng nhập đầy đủ sẽ ra mắt cùng hệ thống thương mại điện tử."
     },
-    "signup": {
-      "title": "Tạo Tài Khoản FashionFable",
-      "body": "Trở thành thành viên FashionFable Insider để nhận quyền truy cập sớm các bộ sưu tập giới hạn One-Off.",
-      "b1": "Miễn phí chuyển phát nhanh cho đơn hàng đầu tiên trong mùa.",
-      "b2": "Ưu tiên xem trước 24 giờ cho các mẫu dệt kim giới hạn.",
-      "b3": "Đăng ký nhận bản tin ở cuối trang để nhận thư mời sự kiện atelier."
+    "personalization": {
+      "title": "Dịch Vụ Cá Nhân Hóa",
+      "body": "Dập nổi ký tự viết tắt thủ công và thêu chỉ đồng màu trên các mẫu len, đồ da và phụ kiện du lịch tuyển chọn.",
+      "b1": "Miễn phí dập chìm, ép nhũ vàng hoặc đồng ánh kim cho sản phẩm áp dụng.",
+      "b2": "Hoàn thiện thủ công tại atelier SoHo và Le Marais trong 48 giờ.",
+      "b3": "Thực hiện trực tiếp tại boutique hoặc qua chuyên viên tư vấn khách hàng."
+    },
+    "packaging": {
+      "title": "Đóng Gói Độc Quyền Atelier",
+      "body": "Mỗi đơn hàng được gói trong giấy lụa lưu trữ không axit kèm lựa chọn túi tote vải tái sử dụng hoặc túi boutique.",
+      "b1": "100% giấy tái chế đạt chuẩn FSC và ruy-băng cotton hữu cơ.",
+      "b2": "Tặng kèm thiệp viết tay miễn phí theo yêu cầu.",
+      "b3": "Bao bọc bảo vệ trang phục không nhựa, lý tưởng để bảo quản dài lâu."
+    },
+    "collect": {
+      "title": "Nhận Hàng Tại Cửa Hàng",
+      "body": "Đặt trước trực tuyến và nhận đơn hàng tại boutique FashionFable gần nhất kèm trải nghiệm thử đồ riêng.",
+      "b1": "Sẵn sàng nhận sau 2 giờ đối với sản phẩm có sẵn tại boutique.",
+      "b2": "Miễn phí là hơi và hỗ trợ chỉnh sửa kích cỡ ngay tại chỗ.",
+      "b3": "Lưu giữ đơn hàng an toàn tối đa 14 ngày tại cửa hàng bạn chọn."
+    },
+    "giftcards": {
+      "title": "Thẻ Quà Tặng FashionFable",
+      "body": "Trao gửi những thiết kế len vượt thời gian cùng trải nghiệm atelier qua thẻ quà tặng in nổi hoặc điện tử.",
+      "b1": "Mệnh giá linh hoạt từ $50 đến $1,000, không giới hạn thời hạn.",
+      "b2": "Thẻ vật lý được đặt trong phong bì vải lanh niêm phong sáp.",
+      "b3": "Áp dụng trực tuyến và tại toàn bộ hệ thống flagship FashionFable."
+    },
+    "policies": {
+      "title": "Chính Sách & Quyền Riêng Tư",
+      "body": "Chúng tôi cam kết minh bạch tuyệt đối về nguồn gốc chất liệu, bảo mật thông tin và dịch vụ bảo hành trọn đời.",
+      "b1": "Thông tin khách hàng tuyệt đối không chia sẻ cho bên thứ ba.",
+      "b2": "Mọi thiết kế đều được hỗ trợ bảo dưỡng đường may và sợi len miễn phí.",
+      "b3": "Mọi đơn hàng đều vận chuyển trung hòa carbon và có bảo hiểm đầy đủ."
+    },
+    "returns": {
+      "title": "Chính Sách Đổi Trả",
+      "body": "Đổi trả miễn phí trong 30 ngày và hỗ trợ đổi kích cỡ linh hoạt cho mọi sản phẩm chưa qua sử dụng.",
+      "b1": "Tem gửi trả trả trước có sẵn trong mỗi kiện hàng boutique.",
+      "b2": "Gửi ngay kích cỡ mới ngay khi đơn hoàn trả được xác nhận.",
+      "b3": "Hỗ trợ đổi trả trực tiếp tại mọi cửa hàng flagship."
+    },
+    "about": {
+      "title": "Về FashionFable",
+      "body": "Khởi nguồn như một atelier đồ len hiện đại, FashionFable kết hợp phom dáng kiến trúc với sợi tự nhiên thượng hạng.",
+      "b1": "Thiết kế giữa New York và Paris cùng các xưởng dệt gia đình độc lập.",
+      "b2": "Chuyên sâu về cashmere siêu nhẹ, merino và cotton hữu cơ tinh tuyển.",
+      "b3": "Cam kết chế tác số lượng nhỏ để trang phục bền đẹp qua nhiều mùa mốt."
+    },
+    "news": {
+      "title": "Báo Chí & Tạp Chí",
+      "body": "Cập nhật ấn phẩm lookbook theo mùa, hợp tác xưởng dệt và các buổi trưng bày từ studio FashionFable.",
+      "b1": "Lookbook Thu Đông 2024 Nam & Nữ hiện đang trưng bày tại các flagship.",
+      "b2": "Báo cáo Xưởng Cashmere Tái Sinh Mùa Thu 2024 đã chính thức phát hành.",
+      "b3": "Liên hệ báo chí: press@fashionfable.example"
+    },
+    "careers": {
+      "title": "Tuyển Dụng Tại FashionFable",
+      "body": "Chúng tôi tìm kiếm những chuyên gia dệt kim, biên tập viên thời trang và chuyên viên tư vấn yêu nghề thủ công.",
+      "b1": "Vị trí đang mở: Thiết kế Đồ Len, Tư Vấn Atelier và Phát Triển Bền Vững.",
+      "b2": "Văn phòng tại New York, Paris và TP. Hồ Chí Minh.",
+      "b3": "Gửi hồ sơ của bạn về careers@fashionfable.example"
+    },
+    "investors": {
+      "title": "Quan Hệ Nhà Đầu Tư",
+      "body": "FashionFable vận hành độc lập với tầm nhìn dài hạn về sản xuất xa xỉ bền vững, tối thiểu rác thải.",
+      "b1": "Báo cáo Tác Động & Tài Chính thường niên công bố vào mùa xuân hàng năm.",
+      "b2": "Mô hình trực tiếp đến khách hàng với tỷ lệ bán nguyên giá trên 90%.",
+      "b3": "Liên hệ nhà đầu tư: ir@fashionfable.example"
+    },
+    "faqs": {
+      "title": "Câu Hỏi Thường Gặp",
+      "body": "Giải đáp nhanh về kích cỡ, bảo quản len cashmere và các dịch vụ miễn phí tại boutique.",
+      "b1": "Chọn cỡ: Dòng featherlight có phom suông chuẩn; chọn nhỏ hơn 1 cỡ nếu thích ôm gọn.",
+      "b2": "Bảo quản: Để áo thoáng khí giữa các lần mặc và giặt tay nước lạnh với nước giặt len.",
+      "b3": "Chỉnh sửa: Mọi sản phẩm len và may đo đều được chỉnh sửa miễn phí."
+    },
+    "payment": {
+      "title": "Phương Thức Thanh Toán",
+      "body": "Thanh toán mã hóa an toàn và linh hoạt khi mua trực tuyến hoặc tại hệ thống boutique FashionFable.",
+      "b1": "Chấp nhận thẻ tín dụng & ghi nợ quốc tế (Visa, Mastercard, American Express).",
+      "b2": "Hỗ trợ ví điện tử nhanh bao gồm Apple Pay và Shop Pay.",
+      "b3": "Hỗ trợ trả góp 0% lãi suất cho đơn hàng từ $150 trở lên."
     }
   },
   "products": {
@@ -168,6 +283,7 @@
       "cashmere": "Cashmere Nguyên Chất",
       "polo": "Áo Polo Dệt Kim",
       "essentials": "Trang Phục Thiết Yếu",
+      "women": "Đồ Len Nữ",
       "limited": "Phiên Bản Giới Hạn"
     },
     "camila-featherlight": {
@@ -181,6 +297,9 @@
     },
     "shane-cashmere": {
       "desc": "Áo len cổ tròn cashmere hạng A dệt hai sợi đặc trưng với đường vai mềm mại bền bỉ theo thời gian."
+    },
+    "isabelle-featherlight": {
+      "desc": "Đầm len dáng midi thanh lịch từ merino-cashmere siêu nhẹ với đường dệt gân mềm mại tôn vòng eo."
     },
     "elliot-featherlight-polo": {
       "desc": "Áo polo dệt kim tay dài cổ mở thoáng nhẹ, tôn nét lịch lãm hiện đại."

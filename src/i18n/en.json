@@ -14,8 +14,7 @@
     "details": "SEE DETAILS",
     "findStore": "Find a Store",
     "help": "Help",
-    "login": "Log in",
-    "signup": "Sign up"
+    "account": "Account"
   },
   "nav": {
     "primaryLabel": "Primary navigation",
@@ -62,7 +61,13 @@
     "addWishlist": "Save to wishlist",
     "removeWishlist": "Remove from wishlist"
   },
+  "newWeek": {
+    "heading": "New this Week",
+    "subtitle": "Discover our latest arrivals, fresh styles, and new trends today.",
+    "cta": "EXPLORE THE COLLECTION"
+  },
   "editorial": {
+    "heading": "Make it Forever",
     "pilgrimTitle": "Pilgrim Favorites",
     "pilgrimDesc": "Shop our Tees, Sweatshirts & More.",
     "chooseTitle": "Choose Yourself",
@@ -77,21 +82,54 @@
     "subtitle": "Here's how we bring you high-quality products with minimal environmental impact.",
     "cta": "OUR MISSION"
   },
+  "guarantees": {
+    "madeTitle": "Made to Order",
+    "madeDesc": "Custom-crafted pieces tailored uniquely to your style.",
+    "deliveryTitle": "Free Delivery",
+    "deliveryDesc": "Enjoy free shipping on all orders, no minimum required.",
+    "resizeTitle": "Free Re-Sizing",
+    "resizeDesc": "Complimentary resizing for the perfect fit, guaranteed."
+  },
+  "services": {
+    "heading": "Our Services",
+    "personalizationTitle": "Personalization",
+    "personalizationDesc": "Emboss select bags, luggage, belts, leather accessories, and items from the pet's collection with initials to create a truly unique piece.",
+    "personalizationCta": "DISCOVER THE COLLECTION",
+    "packagingTitle": "Packaging",
+    "packagingDesc": "Choose between our online exclusive tote or boutique shopping bag to give your order the perfect finish.",
+    "packagingCta": "EXPLORE LOGO PACKAGING",
+    "collectTitle": "Collect In Store",
+    "collectDesc": "Order online today and pick up your items at your nearest FashionFable boutique with complimentary styling assistance.",
+    "collectCta": "DISCOVER NOW"
+  },
   "footer": {
-    "about": "Timeless knitwear, refined tailoring, and responsibly sourced natural fibers crafted for enduring everyday luxury.",
-    "shopHeading": "SHOP",
-    "careHeading": "CLIENT CARE",
-    "newsletterHeading": "JOIN THE FABLE",
-    "newsletterDesc": "Receive private previews, seasonal lookbooks, and atelier invitations.",
-    "newsletterPlaceholder": "Enter your email",
-    "newsletterBtn": "SUBSCRIBE",
+    "newsletterHeading": "Are you in the loop?",
+    "newsletterDesc": "Enjoy 20% off your first order.",
+    "newsletterPlaceholder": "Email address",
+    "newsletterBtn": "Subscribe to newsletter",
     "newsletterInvalid": "Please enter a valid email address.",
     "newsletterSuccess": "Thank you for subscribing to FashionFable.",
-    "shipping": "Shipping & Delivery",
-    "returns": "Returns & Exchanges",
+    "serviceHeading": "Customer Service",
+    "giftCards": "Gift Cards",
+    "myAccount": "My Account",
+    "policies": "Policies",
+    "ordersShipping": "Orders and Shipping",
+    "returnsExchanges": "Returns and Exchanges",
+    "contactUs": "Contact Us",
+    "companyHeading": "Company",
+    "aboutBrand": "About FashionFable",
+    "news": "News",
+    "careers": "Careers",
+    "investors": "Investors",
+    "purpose": "Purpose",
     "sustainability": "Sustainability",
-    "contact": "Contact Atelier",
-    "copyright": "© 2026 FashionFable. All rights reserved."
+    "helpHeading": "Help",
+    "getHelp": "Get Help",
+    "store": "Store",
+    "faqs": "FAQs",
+    "paymentOptions": "Payment Options",
+    "copyright": "© 2024 FashionFable. All rights reserved.",
+    "credit": "Design inspired by FashionFable Atelier"
   },
   "modal": {
     "close": "Close",
@@ -147,19 +185,96 @@
       "b2": "Garment Care: Cold hand wash or eco dry clean for featherlight cashmere.",
       "b3": "Live styling support available Mon–Sun, 9am–8pm EST."
     },
-    "login": {
-      "title": "Member Sign In",
-      "body": "Access your saved wishlist, order history, and private atelier appointments in this preview experience.",
+    "account": {
+      "title": "FashionFable Account",
+      "body": "Manage your saved wishlist, shopping bag, and private atelier appointments in this preview experience.",
       "b1": "Your wishlist and shopping bag sync locally in this browser.",
-      "b2": "Full account authentication is planned for the commerce backend release.",
-      "b3": "Need order help? Reach our Client Concierge anytime."
+      "b2": "Insider members receive 24-hour early access to One-Off capsules.",
+      "b3": "Full account sign-in is planned for the commerce backend release."
     },
-    "signup": {
-      "title": "Create a FashionFable Account",
-      "body": "Join FashionFable Insider for early access to limited One-Off knitwear drops and seasonal archive events.",
-      "b1": "Complimentary express shipping on your first seasonal order.",
-      "b2": "Early 24-hour preview for limited edition One-Off capsules.",
-      "b3": "Subscribe in the footer to receive upcoming atelier invitations."
+    "personalization": {
+      "title": "Bespoke Personalization",
+      "body": "Add hand-pressed monogramming and tonal embroidery to select knitwear, leather goods, and travel essentials.",
+      "b1": "Complimentary blind, gold-foil, or bronze-foil initials on eligible pieces.",
+      "b2": "Hand-finished at our SoHo and Le Marais ateliers within 48 hours.",
+      "b3": "Available in-store or by requesting personalization with Client Concierge."
+    },
+    "packaging": {
+      "title": "Signature Atelier Packaging",
+      "body": "Every order arrives wrapped in acid-free archival tissue with your choice of reusable canvas tote or boutique shopping bag.",
+      "b1": "100% FSC-certified recycled paperboard and organic cotton ribbons.",
+      "b2": "Complimentary handwritten gift card included upon request.",
+      "b3": "Plastic-free protective garment wraps designed for long-term storage."
+    },
+    "collect": {
+      "title": "Collect In Store",
+      "body": "Reserve pieces online and collect your order at your nearest FashionFable boutique with optional private fitting.",
+      "b1": "Ready for pickup within 2 hours for in-stock boutique pieces.",
+      "b2": "Complimentary steaming and on-the-spot re-sizing adjustments.",
+      "b3": "Held securely for up to 14 days at your selected flagship."
+    },
+    "giftcards": {
+      "title": "FashionFable Gift Cards",
+      "body": "Share timeless knitwear and bespoke atelier experiences with physical embossed or digital gift cards.",
+      "b1": "Available in denominations from $50 to $1,000 with no expiration.",
+      "b2": "Physical cards arrive in a linen envelope with wax seal.",
+      "b3": "Redeemable online and across all FashionFable flagship boutiques."
+    },
+    "policies": {
+      "title": "Store Policies & Privacy",
+      "body": "We operate with complete transparency across garment provenance, client privacy, and lifetime care guarantees.",
+      "b1": "Client data is never sold or shared with third-party advertisers.",
+      "b2": "Every piece includes complimentary seam and knit repair support.",
+      "b3": "All orders ship carbon-neutral with full transit protection."
+    },
+    "returns": {
+      "title": "Returns & Exchanges",
+      "body": "Enjoy effortless 30-day complimentary returns and free re-sizing exchanges on all unworn pieces.",
+      "b1": "Prepaid return labels included in every boutique parcel.",
+      "b2": "Instant size exchanges dispatched as soon as your return is scanned.",
+      "b3": "In-store returns and exchanges accepted at all flagship locations."
+    },
+    "about": {
+      "title": "About FashionFable",
+      "body": "Founded as a modern knitwear atelier, FashionFable pairs architectural silhouettes with heirloom-grade natural fibers.",
+      "b1": "Designed between New York and Paris with independent family mills.",
+      "b2": "Focused on featherlight cashmere, merino, and organic cotton essentials.",
+      "b3": "Committed to small-batch craft built to outlast seasonal trends."
+    },
+    "news": {
+      "title": "Press & Journal",
+      "body": "Explore seasonal lookbook releases, mill partnerships, and upcoming gallery presentations from the FashionFable studio.",
+      "b1": "Fall Winter 2024 Men's & Women's lookbooks now showing in flagship.",
+      "b2": "New Regenerative Cashmere Mill Report published for Autumn 2024.",
+      "b3": "Press inquiries: press@fashionfable.example"
+    },
+    "careers": {
+      "title": "Careers at FashionFable",
+      "body": "We bring together knitwear technologists, editorial storytellers, and boutique stylists who care deeply about craft.",
+      "b1": "Open roles across Knitwear Design, Atelier Styling, and Sustainability.",
+      "b2": "Studios in New York, Paris, and Ho Chi Minh City.",
+      "b3": "Share your portfolio with careers@fashionfable.example"
+    },
+    "investors": {
+      "title": "Investor Relations",
+      "body": "FashionFable is independently operated with a long-term commitment to profitable, low-waste luxury manufacturing.",
+      "b1": "Annual Impact & Financial Summary published each spring.",
+      "b2": "Direct-to-client flagship and digital model with >90% full-price sell-through.",
+      "b3": "Investor inquiries: ir@fashionfable.example"
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "body": "Quick answers on sizing, cashmere care, and complimentary boutique services.",
+      "b1": "Sizing: Our featherlight silhouettes follow a relaxed tailored fit; size down for a closer drape.",
+      "b2": "Care: Air garments between wears and hand wash cold with gentle wool wash.",
+      "b3": "Re-sizing: Complimentary alterations are included on all knitwear and tailoring."
+    },
+    "payment": {
+      "title": "Payment Options",
+      "body": "Flexible, encrypted checkout options available online and across all FashionFable boutiques.",
+      "b1": "Major credit & debit cards (Visa, Mastercard, American Express).",
+      "b2": "Express digital wallets including Apple Pay and Shop Pay.",
+      "b3": "Interest-free split installments available on orders over $150."
     }
   },
   "products": {
@@ -168,6 +283,7 @@
       "cashmere": "Pure Cashmere",
       "polo": "Tailored Knit",
       "essentials": "Everyday Luxury",
+      "women": "Women's Knitwear",
       "limited": "Limited Archive"
     },
     "camila-featherlight": {
@@ -181,6 +297,9 @@
     },
     "shane-cashmere": {
       "desc": "Signature two-ply Grade-A cashmere crewneck featuring saddle shoulders and enduring cold-weather softness."
+    },
+    "isabelle-featherlight": {
+      "desc": "Graceful midi knit dress spun from featherlight merino-cashmere with fluid rib detailing and sculpted waist definition."
     },
     "elliot-featherlight-polo": {
       "desc": "Refined long-sleeve knit polo with an open collar and breathable featherlight finish tailored for modern dressing."

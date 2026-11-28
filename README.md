@@ -30,13 +30,14 @@
 
 **FashionFable** là ứng dụng web tĩnh (**HTML5 / CSS3 / Vanilla JavaScript**, không phụ thuộc framework) theo phong cách thương mại điện tử thời trang cao cấp, hỗ trợ đa ngôn ngữ (**i18n**) với **Tiếng Anh (`en`) mặc định**, **2 giao diện Sáng / Tối** và triển khai tự động lên GitHub Pages.
 
-- **Top Utility Bar & Sticky Black Navbar:** Thanh thông báo miễn phí vận chuyển (`FREE SHIPPING ON ORDERS $70+` kèm modal chi tiết), liên kết tiện ích (`Find a Store`, `Help`, `Log in`, `Sign up`), bộ chuyển ngôn ngữ `EN / VI`, nút chuyển giao diện `Light / Dark` và thanh điều hướng đen cố định (`#111111`) tích hợp **Live Search**, **Wishlist** và **Shopping Bag** kèm huy hiệu đếm số lượng.
-- **Full-Bleed Editorial Hero (`#home`):** Ảnh chiến dịch Thu Đông toàn khung (`hero-fw24.jpg`) với chữ biểu trưng **`FashionFable`** khổ lớn kiểu serif (`Playfair Display`), tiêu đề *Men's Fall Winter 2024* và nút vuông sắc nét `EXPLORE THE COLLECTION ›`.
-- **Explore Our Collection (`#collections`):** 3 thẻ biên tập tỷ lệ `3:4` (*Men's*, *Women's*, *Kid's Collection*) hiển thị dạng lưới 3 cột trên desktop và cuộn ngang snap kèm thẻ kế tiếp hé lộ trên mobile.
-- **Tabbed Product Showcase (`#featured`):** 4 tab tương tác ARIA (*Best Seller*, *Trending*, *New*, *One off*) hiển thị sản phẩm kèm nút yêu thích, thanh `QUICK VIEW`, và modal xem nhanh (`#quickview-modal`) hỗ trợ chọn cỡ (`XS–XL`) cùng focus trap.
-- **Dual Editorial Promo Banners (`#editorial`):** Khối chia bất đối xứng `1.55fr / 1fr` trên desktop (*Pilgrim Favorites* & *Choose Yourself*), tự động xếp dọc gọn gàng trên mobile.
-- **Shop by Classics (`#classics`) & Sustainability Banner (`#mission`):** Bộ sưu tập kinh điển (*Elliot Featherlight Polo*, *Martine Featherlight*, *Shane Cashmere*, *Camila Featherlight*) và banner phát triển bền vững toàn chiều rộng (`banner-sustainable.jpg`) mở modal *Our Mission*.
-- **Interactive Shopping Bag, Wishlist & Footer:** Ngăn kéo giỏ hàng trượt bên (`#bag-drawer`) có thanh tiến độ miễn phí vận chuyển `$70+`, lưu trạng thái `localStorage` (`fashionfable_cart`, `fashionfable_wishlist`), và footer 4 cột kèm biểu mẫu đăng ký bản tin có kiểm tra email phía client.
+- **Top Utility Bar & Sticky Black Navbar:** Thanh thông báo miễn phí vận chuyển (`FREE SHIPPING ON ORDERS $70+` kèm modal chi tiết), liên kết bên trái có biểu tượng (`Find a Store`, `Help`), bên phải (`Account`, `EN / VI`, `Dark / Light`) và thanh điều hướng đen cố định (`#111111`, cao `52px`) tích hợp **Live Search**, **Wishlist** và **Shopping Bag** kèm huy hiệu đếm số lượng.
+- **Full-Bleed Editorial Hero (`#home`):** Ảnh chiến dịch Thu Đông toàn khung 1 màn hình (`hero-fw24.jpg`) với chữ biểu trưng **`FashionFable`** khổ lớn (`Abril Fatface`), tiêu đề *Men's Fall Winter 2024* và nút ngà ấm `#FAF8F0` `EXPLORE THE COLLECTION ›`.
+- **Explore Our Collection (`#collections`):** 3 thẻ biên tập tương tác mở rộng mượt khi hover trên desktop (*Men's*, *Women's*, *Kid's Collection*) với nút `SHOP NOW ›` hé mở tinh tế; tự động chuyển sang cuộn ngang snap kèm thẻ kế tiếp hé lộ trên mobile.
+- **Tabbed Product Showcase (`#featured`):** 4 tab tương tác ARIA (*Best Seller*, *Trending*, *New*, *One off*) với hiệu ứng xuất hiện so le (*staggered reveal*), nút yêu thích, thanh `QUICK VIEW` và modal xem nhanh (`#quickview-modal`) chọn cỡ (`XS–XL`).
+- **New this Week (`#new-week`) & Make it Forever (`#editorial`):** Banner toàn chiều rộng *New this Week* (`banner-new-week.jpg`) với nút kính mờ tối khi hover, tiếp nối bởi mục *Make it Forever* chia bất đối xứng `1.55fr / 1fr` (*Pilgrim Favorites* & *Choose Yourself*).
+- **Shop by Classics (`#classics`) & Sustainability Banner (`#mission`):** Bộ sưu tập kinh điển (*Elliot Featherlight Polo*, *Martine Featherlight*, *Shane Cashmere*, *Isabelle Featherlight*) và banner phát triển bền vững toàn chiều rộng (`banner-sustainable.jpg`).
+- **Brand Guarantees (`#guarantees`) & Our Services (`#services`):** Dải cam kết 3 cột (*Made to Order*, *Free Delivery*, *Free Re-Sizing*) và khu vực dịch vụ cao cấp (*Personalization*, *Packaging*, *Collect In Store*) mở modal chi tiết.
+- **Signature Giant Wordmark Footer & Interactive Bag:** Footer nổi bật với chữ **`FashionFable`** khổ lớn toàn chiều rộng, lưới 4 cột (*Newsletter*, *Customer Service*, *Company*, *Help*) cùng ngăn kéo giỏ hàng trượt bên (`#bag-drawer`) có thanh tiến độ miễn phí vận chuyển `$70+` và lưu `localStorage`.
 
 ---
 
@@ -60,7 +61,7 @@
 | **Bảng màu chính (Monochrome Luxury)** | Obsidian `#111111` · Warm Ivory `#FAF9F6` · Warm Bronze Accent `#8C6A4A` (Light) / `#C49B72` (Dark) |
 | **Nền giao diện (Canvas & Surface)** | Light `#FAF9F6` / `#FFFFFF` / Navbar `#111111` · Dark `#0D0D0F` / `#16161A` / Navbar `#09090B` |
 | **Chữ chính & phụ** | Light `#111111` / `#555555` · Dark `#F5F3EF` / `#A8A49D` |
-| **Typography** | `Playfair Display` (`600–900`, tiêu đề & wordmark `FashionFable`) · `Plus Jakarta Sans` (`400–700`, UI & giá) |
+| **Typography** | `Abril Fatface` (Display wordmark & tiêu đề lớn) · `Noto Serif Display` (Serif editorial & navbar) · `Plus Jakarta Sans` (UI & giá) |
 | **Bộ logo SVG đồng bộ** | `logo-mark.svg`, `logo-full-light.svg`, `logo-full-dark.svg`, `favicon.svg` |
 
 ---
@@ -74,7 +75,7 @@ Fashion-Fable/
 │       └── deploy.yml          # GitHub Actions triển khai ./src lên GitHub Pages
 ├── src/
 │   ├── assets/
-│   │   └── images/             # Bộ logo SVG & 13 ảnh biên tập/sản phẩm (.jpg)
+│   │   └── images/             # Bộ logo SVG & 18 ảnh biên tập/sản phẩm/dịch vụ (.jpg)
 │   ├── css/
 │   │   └── style.css           # Design Tokens (Light/Dark), editorial grids, modals & drawer
 │   ├── i18n/
@@ -94,7 +95,7 @@ Fashion-Fable/
 
 - [x] Khởi tạo Git repository (`main`), workflow GitHub Pages và tài liệu `README.md`.
 - [x] Xây dựng bộ nhận diện `FashionFable` SVG (`logo-mark`, `logo-full-light/dark`, `favicon`) và Design Tokens.
-- [x] Thiết kế & hoàn thiện giao diện responsive với Hero toàn khung, Collection, Showcase Tabs, Promo Split, Classics & Sustainability Banner (`src/index.html`, `src/css/style.css`).
+- [x] Thiết kế & hoàn thiện giao diện responsive với Hero 1 màn hình, Collection hover-expand, Showcase Tabs, *New this Week*, *Make it Forever*, Classics, Sustainability, Guarantees, *Our Services* & Giant Wordmark Footer (`src/index.html`, `src/css/style.css`).
 - [x] Hoàn thiện hệ thống đa ngôn ngữ `i18n` mặc định Tiếng Anh (`en`) và Tiếng Việt (`vi`) (`src/i18n/`, `src/js/i18n.js`).
 - [x] Hoàn thiện 2 giao diện Light (mặc định) / Dark chống FOUC (`src/js/theme.js`).
 - [x] Xây dựng Quick-View modal, Shopping Bag drawer (thanh miễn phí vận chuyển `$70+`), Wishlist, Live Search & Info modal (`src/js/main.js`).

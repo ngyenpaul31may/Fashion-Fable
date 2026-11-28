@@ -50,7 +50,73 @@
          ===================================================================== -->
     <div class="announcement-bar">
       <div class="container announcement-inner">
-        <div class="announcement-controls">
+        <div class="announcement-left">
+          <button
+            type="button"
+            class="utility-link utility-link-icon"
+            data-info-trigger="store"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M12 21C12 21 18.5 14.9 18.5 9.8C18.5 6.05 15.59 3 12 3C8.41 3 5.5 6.05 5.5 9.8C5.5 14.9 12 21 12 21Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <circle cx="12" cy="9.8" r="2.2" stroke="currentColor" stroke-width="1.8" />
+            </svg>
+            <span data-i18n="announcement.findStore">Find a Store</span>
+          </button>
+
+          <button
+            type="button"
+            class="utility-link utility-link-icon"
+            data-info-trigger="help"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M9.6 9.4C9.9 8.1 10.9 7.3 12.1 7.3C13.5 7.3 14.6 8.2 14.6 9.5C14.6 10.7 13.7 11.3 12.7 11.9C12.2 12.2 12 12.6 12 13.4"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+              <circle cx="12" cy="16.7" r="1" fill="currentColor" />
+            </svg>
+            <span data-i18n="announcement.help">Help</span>
+          </button>
+        </div>
+
+        <p class="announcement-message">
+          <span data-i18n="announcement.text">FREE SHIPPING ON ORDERS $70+</span>
+          <button
+            type="button"
+            class="announcement-details-btn"
+            data-info-trigger="shipping"
+            data-i18n="announcement.details"
+          >
+            SEE DETAILS
+          </button>
+        </p>
+
+        <div class="announcement-right">
+          <button
+            type="button"
+            class="utility-link utility-link-icon"
+            data-info-trigger="account"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="8.2" r="3.7" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M5 19.8C5.8 16.4 8.6 14.5 12 14.5C15.4 14.5 18.2 16.4 19 19.8"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span data-i18n="announcement.account">Account</span>
+          </button>
+          <span class="utility-sep" aria-hidden="true">|</span>
           <div
             class="lang-switcher"
             role="group"
@@ -84,56 +150,6 @@
             aria-label="Switch to dark theme"
           >
             <span data-theme-label>Dark</span>
-          </button>
-        </div>
-
-        <p class="announcement-message">
-          <span data-i18n="announcement.text">FREE SHIPPING ON ORDERS $70+</span>
-          <button
-            type="button"
-            class="announcement-details-btn"
-            data-info-trigger="shipping"
-            data-i18n="announcement.details"
-          >
-            SEE DETAILS
-          </button>
-        </p>
-
-        <div class="announcement-utility">
-          <button
-            type="button"
-            class="utility-link"
-            data-info-trigger="store"
-            data-i18n="announcement.findStore"
-          >
-            Find a Store
-          </button>
-          <span class="utility-sep" aria-hidden="true">|</span>
-          <button
-            type="button"
-            class="utility-link"
-            data-info-trigger="help"
-            data-i18n="announcement.help"
-          >
-            Help
-          </button>
-          <span class="utility-sep" aria-hidden="true">|</span>
-          <button
-            type="button"
-            class="utility-link"
-            data-info-trigger="login"
-            data-i18n="announcement.login"
-          >
-            Log in
-          </button>
-          <span class="utility-sep" aria-hidden="true">|</span>
-          <button
-            type="button"
-            class="utility-link"
-            data-info-trigger="signup"
-            data-i18n="announcement.signup"
-          >
-            Sign up
           </button>
         </div>
       </div>
@@ -370,11 +386,8 @@
             <button type="button" data-info-trigger="help" data-i18n="announcement.help">
               Help
             </button>
-            <button type="button" data-info-trigger="login" data-i18n="announcement.login">
-              Log in
-            </button>
-            <button type="button" data-info-trigger="signup" data-i18n="announcement.signup">
-              Sign up
+            <button type="button" data-info-trigger="account" data-i18n="announcement.account">
+              Account
             </button>
             <button type="button" id="mobile-wishlist-trigger" data-i18n="modal.wishlistTitle">
               Your Wishlist
@@ -456,7 +469,7 @@
       <!-- =====================================================================
            4. Explore Our Collection
            ===================================================================== -->
-      <section class="section" id="collections">
+      <section class="section reveal-section" id="collections">
         <div class="container">
           <h2 class="section-heading" data-i18n="collections.heading">
             Explore Our Collection
@@ -547,7 +560,7 @@
       <!-- =====================================================================
            5. Tabbed Product Showcase
            ===================================================================== -->
-      <section class="section" id="featured">
+      <section class="section reveal-section" id="featured">
         <div class="container">
           <div
             class="showcase-tabs"
@@ -620,10 +633,45 @@
       </section>
 
       <!-- =====================================================================
-           6. Dual Editorial Promo Banners
+           6. New this Week Editorial Banner
            ===================================================================== -->
-      <section class="section section-tight" id="editorial">
+      <section class="new-week-section reveal-section" id="new-week">
+        <img
+          src="assets/images/banner-new-week.jpg"
+          alt="New this Week latest editorial arrivals"
+          class="new-week-bg"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="new-week-scrim" aria-hidden="true"></div>
+        <div class="container new-week-inner">
+          <h2 class="new-week-heading" data-i18n="newWeek.heading">
+            New this Week
+          </h2>
+          <p class="new-week-subtitle" data-i18n="newWeek.subtitle">
+            Discover our latest arrivals, fresh styles, and new trends today.
+          </p>
+          <a
+            href="#featured"
+            class="btn-editorial btn-editorial-glass"
+            data-tab-jump="new"
+          >
+            <span data-i18n="newWeek.cta">EXPLORE THE COLLECTION</span>
+            <svg class="btn-chevron" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M4.2 2.2L8 6L4.2 9.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           7. Make it Forever — Dual Editorial Promo Banners
+           ===================================================================== -->
+      <section class="section reveal-section" id="editorial">
         <div class="container">
+          <h2 class="section-heading" data-i18n="editorial.heading">
+            Make it Forever
+          </h2>
           <div class="promo-split">
             <article class="promo-banner">
               <img
@@ -681,9 +729,9 @@
       </section>
 
       <!-- =====================================================================
-           7. Shop by Classics
+           8. Shop by Classics
            ===================================================================== -->
-      <section class="section" id="classics">
+      <section class="section reveal-section" id="classics">
         <div class="container">
           <h2 class="section-heading" data-i18n="classics.heading">
             Shop by Classics
@@ -693,9 +741,9 @@
       </section>
 
       <!-- =====================================================================
-           8. Full-Width Sustainability Banner
+           9. Full-Width Sustainability Banner
            ===================================================================== -->
-      <section class="mission-section" id="mission">
+      <section class="mission-section reveal-section" id="mission">
         <img
           src="assets/images/banner-sustainable.jpg"
           alt="Sustainable luxury fabrics and atelier craft"
@@ -724,110 +772,316 @@
           </div>
         </div>
       </section>
-    </main>
 
-    <!-- =====================================================================
-         9. Minimal Luxury Footer
-         ===================================================================== -->
-    <footer class="site-footer" id="footer">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <a href="#home" class="footer-wordmark">FashionFable</a>
-            <p class="footer-about" data-i18n="footer.about">
-              Timeless knitwear, refined tailoring, and responsibly sourced
-              natural fibers crafted for enduring everyday luxury.
+      <!-- =====================================================================
+           10. Brand Guarantees Strip
+           ===================================================================== -->
+      <section class="guarantees-section reveal-section" id="guarantees">
+        <div class="container guarantees-grid">
+          <div class="guarantee-item">
+            <svg class="guarantee-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="6.5" cy="7" r="2.5" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="6.5" cy="17" r="2.5" stroke="currentColor" stroke-width="1.5" />
+              <path
+                d="M8.6 8.6L19.5 17.5M8.6 15.4L19.5 6.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+            <h3 data-i18n="guarantees.madeTitle">Made to Order</h3>
+            <p data-i18n="guarantees.madeDesc">
+              Custom-crafted pieces tailored uniquely to your style.
             </p>
           </div>
 
-          <div class="footer-col">
-            <h3 data-i18n="footer.shopHeading">SHOP</h3>
-            <ul>
-              <li>
-                <a href="#featured" data-tab-jump="new" data-i18n="nav.newArrivals">
-                  NEW ARRIVALS
-                </a>
-              </li>
-              <li><a href="#collections" data-i18n="nav.men">MEN</a></li>
-              <li><a href="#collections" data-i18n="nav.women">WOMEN</a></li>
-              <li><a href="#collections" data-i18n="nav.kids">KIDS</a></li>
-              <li><a href="#classics" data-i18n="classics.heading">Shop by Classics</a></li>
-            </ul>
+          <div class="guarantee-item">
+            <svg class="guarantee-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M2.5 7.5H14.5V16.5H2.5V7.5Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M14.5 10.5H18.5L21.5 13.5V16.5H14.5V10.5Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <circle cx="7" cy="17.2" r="2" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="17.5" cy="17.2" r="2" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            <h3 data-i18n="guarantees.deliveryTitle">Free Delivery</h3>
+            <p data-i18n="guarantees.deliveryDesc">
+              Enjoy free shipping on all orders, no minimum required.
+            </p>
           </div>
 
-          <div class="footer-col">
-            <h3 data-i18n="footer.careHeading">CLIENT CARE</h3>
-            <ul>
-              <li>
-                <button
-                  type="button"
-                  data-info-trigger="shipping"
-                  data-i18n="footer.shipping"
-                >
-                  Shipping &amp; Delivery
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  data-info-trigger="help"
-                  data-i18n="footer.returns"
-                >
-                  Returns &amp; Exchanges
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  data-info-trigger="mission"
-                  data-i18n="footer.sustainability"
-                >
-                  Sustainability
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  data-info-trigger="store"
-                  data-i18n="footer.contact"
-                >
-                  Contact Atelier
-                </button>
-              </li>
-            </ul>
+          <div class="guarantee-item">
+            <svg class="guarantee-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M4 16L16 4L20 8L8 20L4 16Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12.5 7.5L14.5 9.5M9.5 10.5L11.5 12.5M6.5 13.5L8.5 15.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+            <h3 data-i18n="guarantees.resizeTitle">Free Re-Sizing</h3>
+            <p data-i18n="guarantees.resizeDesc">
+              Complimentary resizing for the perfect fit, guaranteed.
+            </p>
           </div>
+        </div>
+      </section>
 
+      <!-- =====================================================================
+           11. Our Services
+           ===================================================================== -->
+      <section class="section reveal-section" id="services">
+        <div class="container">
+          <h2 class="section-heading" data-i18n="services.heading">
+            Our Services
+          </h2>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-media">
+                <img
+                  src="assets/images/service-personalization.jpg"
+                  alt="Bespoke leather and knitwear personalization"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 data-i18n="services.personalizationTitle">Personalization</h3>
+              <p data-i18n="services.personalizationDesc">
+                Emboss select bags, luggage, belts, leather accessories, and
+                items from the pet's collection with initials to create a truly
+                unique piece.
+              </p>
+              <button
+                type="button"
+                class="service-cta"
+                data-info-trigger="personalization"
+              >
+                <span data-i18n="services.personalizationCta">
+                  DISCOVER THE COLLECTION
+                </span>
+                <svg class="btn-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M4.2 2.2L8 6L4.2 9.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </article>
+
+            <article class="service-card">
+              <div class="service-media">
+                <img
+                  src="assets/images/service-packaging.jpg"
+                  alt="Signature FashionFable atelier packaging"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 data-i18n="services.packagingTitle">Packaging</h3>
+              <p data-i18n="services.packagingDesc">
+                Choose between our online exclusive tote or boutique shopping
+                bag to give your order the perfect finish.
+              </p>
+              <button
+                type="button"
+                class="service-cta"
+                data-info-trigger="packaging"
+              >
+                <span data-i18n="services.packagingCta">
+                  EXPLORE LOGO PACKAGING
+                </span>
+                <svg class="btn-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M4.2 2.2L8 6L4.2 9.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </article>
+
+            <article class="service-card">
+              <div class="service-media">
+                <img
+                  src="assets/images/service-collect.jpg"
+                  alt="Collect In Store boutique experience"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 data-i18n="services.collectTitle">Collect In Store</h3>
+              <p data-i18n="services.collectDesc">
+                Order online today and pick up your items at your nearest
+                FashionFable boutique with complimentary styling assistance.
+              </p>
+              <button
+                type="button"
+                class="service-cta"
+                data-info-trigger="collect"
+              >
+                <span data-i18n="services.collectCta">DISCOVER NOW</span>
+                <svg class="btn-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M4.2 2.2L8 6L4.2 9.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         12. Signature Giant Wordmark Footer
+         ===================================================================== -->
+    <footer class="site-footer" id="footer">
+      <div class="container">
+        <div class="footer-giant-wrap" aria-hidden="true">
+          <span class="footer-giant-wordmark">FashionFable</span>
+        </div>
+
+        <div class="footer-grid">
           <div class="footer-col footer-newsletter">
-            <h3 data-i18n="footer.newsletterHeading">JOIN THE FABLE</h3>
+            <h3 data-i18n="footer.newsletterHeading">Are you in the loop?</h3>
             <p data-i18n="footer.newsletterDesc">
-              Receive private previews, seasonal lookbooks, and atelier
-              invitations.
+              Enjoy 20% off your first order.
             </p>
             <form class="newsletter-form" id="newsletter-form" novalidate>
               <input
                 type="email"
                 id="newsletter-email"
-                placeholder="Enter your email"
+                placeholder="Email address"
                 autocomplete="email"
                 data-i18n-placeholder="footer.newsletterPlaceholder"
                 data-i18n-aria="footer.newsletterPlaceholder"
-                aria-label="Enter your email"
+                aria-label="Email address"
               />
               <button
                 type="submit"
-                class="btn-dark"
-                data-i18n="footer.newsletterBtn"
+                class="newsletter-submit-btn"
+                aria-label="Subscribe to newsletter"
+                data-i18n-aria="footer.newsletterBtn"
               >
-                SUBSCRIBE
+                <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M4.2 2.2L8 6L4.2 9.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
               </button>
             </form>
             <p class="newsletter-status" id="newsletter-status" aria-live="polite"></p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.serviceHeading">Customer Service</h3>
+            <ul>
+              <li>
+                <button type="button" data-info-trigger="giftcards" data-i18n="footer.giftCards">
+                  Gift Cards
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="account" data-i18n="footer.myAccount">
+                  My Account
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="policies" data-i18n="footer.policies">
+                  Policies
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="shipping" data-i18n="footer.ordersShipping">
+                  Orders and Shipping
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="returns" data-i18n="footer.returnsExchanges">
+                  Returns and Exchanges
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="help" data-i18n="footer.contactUs">
+                  Contact Us
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.companyHeading">Company</h3>
+            <ul>
+              <li>
+                <button type="button" data-info-trigger="about" data-i18n="footer.aboutBrand">
+                  About FashionFable
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="news" data-i18n="footer.news">
+                  News
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="careers" data-i18n="footer.careers">
+                  Careers
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="investors" data-i18n="footer.investors">
+                  Investors
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="mission" data-i18n="footer.purpose">
+                  Purpose
+                </button>
+              </li>
+              <li>
+                <a href="#mission" data-i18n="footer.sustainability">
+                  Sustainability
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.helpHeading">Help</h3>
+            <ul>
+              <li>
+                <button type="button" data-info-trigger="help" data-i18n="footer.getHelp">
+                  Get Help
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="store" data-i18n="footer.store">
+                  Store
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="faqs" data-i18n="footer.faqs">
+                  FAQs
+                </button>
+              </li>
+              <li>
+                <button type="button" data-info-trigger="payment" data-i18n="footer.paymentOptions">
+                  Payment Options
+                </button>
+              </li>
+            </ul>
           </div>
         </div>
 
         <div class="footer-bottom">
           <p data-i18n="footer.copyright">
-            © 2026 FashionFable. All rights reserved.
+            © 2024 FashionFable. All rights reserved.
+          </p>
+          <p data-i18n="footer.credit">
+            Design inspired by FashionFable Atelier
           </p>
         </div>
       </div>

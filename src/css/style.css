@@ -135,8 +135,16 @@ ul {
   padding: 72px 0;
 }
 
-.section-tight {
-  padding: 20px 0 56px;
+.has-reveal .reveal-section {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.has-reveal .reveal-section.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .section-heading {
@@ -174,6 +182,14 @@ ul {
 .btn-editorial:hover {
   background-color: #111111;
   color: #faf8f0;
+}
+
+.btn-editorial-glass:hover {
+  background-color: rgba(17, 17, 17, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #faf8f0;
+  border-color: #faf8f0;
 }
 
 .btn-chevron {
@@ -250,16 +266,17 @@ ul {
   gap: 12px;
 }
 
-.announcement-controls {
+.announcement-left {
   justify-self: start;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 16px;
   font-family: var(--font-serif);
   font-stretch: 87.5%;
   font-variation-settings: "wdth" 87.5;
-  font-size: 0.72rem;
-  color: var(--text-secondary);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-primary);
 }
 
 .announcement-message {
@@ -295,7 +312,7 @@ ul {
   color: var(--accent);
 }
 
-.announcement-utility {
+.announcement-right {
   justify-self: end;
   display: inline-flex;
   align-items: center;
@@ -311,6 +328,16 @@ ul {
 .utility-link {
   white-space: nowrap;
   transition: opacity var(--transition);
+}
+
+.utility-link-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.utility-link-icon svg {
+  flex-shrink: 0;
 }
 
 .utility-link:hover {
@@ -700,6 +727,17 @@ ul {
   text-align: center;
 }
 
+@keyframes heroLift {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
 .hero-wordmark {
   display: inline-block;
   font-family: var(--font-display);
@@ -714,6 +752,7 @@ ul {
   transform-origin: center top;
   white-space: nowrap;
   user-select: none;
+  animation: heroLift 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .hero-bottom {
@@ -721,6 +760,7 @@ ul {
   flex-direction: column;
   align-items: center;
   gap: 14px;
+  animation: heroLift 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
 }
 
 .hero-subtitle {
@@ -736,11 +776,10 @@ ul {
 }
 
 /* ==========================================================================
-   4. Explore Our Collection (3 Tall Editorial Cards)
+   4. Explore Our Collection (Interactive Flex Expand Cards)
    ========================================================================== */
 .collection-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
   gap: 18px;
 }
 
@@ -752,7 +791,10 @@ ul {
 }
 
 .collection-card {
-  aspect-ratio: 3 / 3.85;
+  flex: 1 1 0;
+  min-width: 0;
+  height: clamp(420px, 38vw, 560px);
+  transition: flex-grow 0.55s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .collection-card img,
@@ -765,8 +807,49 @@ ul {
 }
 
 .collection-card:hover img,
-.promo-banner:hover img {
+.collection-card:focus-within img,
+.promo-banner:hover img,
+.promo-banner:focus-within img {
   transform: scale(1.04);
+}
+
+@media (min-width: 769px) and (hover: hover) {
+  .collection-card:hover,
+  .collection-card:focus-within {
+    flex-grow: 1.32;
+  }
+
+  .collection-card .btn-editorial,
+  .promo-banner .btn-editorial {
+    opacity: 0;
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    margin-top: 0;
+    transform: translateY(10px);
+    overflow: hidden;
+    pointer-events: none;
+    transition: opacity 0.32s ease, transform 0.32s ease, max-height 0.32s ease,
+      margin-top 0.32s ease, padding 0.32s ease, border-width 0.32s ease,
+      background-color var(--transition), color var(--transition);
+  }
+
+  .collection-card:hover .btn-editorial,
+  .collection-card:focus-within .btn-editorial,
+  .promo-banner:hover .btn-editorial,
+  .promo-banner:focus-within .btn-editorial {
+    opacity: 1;
+    max-height: 52px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    margin-top: 8px;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
 }
 
 .card-gradient {
@@ -831,7 +914,6 @@ ul {
   font-family: var(--font-display);
   font-weight: 400;
   font-size: clamp(1.35rem, 2.3vw, 1.85rem);
-  font-weight: 700;
   color: var(--text-muted);
   transition: color var(--transition);
 }
@@ -861,10 +943,26 @@ ul {
   gap: 22px;
 }
 
+@keyframes cardFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .product-card {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+.product-card.is-stagger-in {
+  animation: cardFadeUp 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--stagger, 0) * 75ms);
 }
 
 .product-media {
@@ -979,7 +1077,71 @@ ul {
 }
 
 /* ==========================================================================
-   6. Dual Editorial Promo Banners (Asymmetric 1.55fr 1fr Split)
+   6. New this Week Full-Width Editorial Banner
+   ========================================================================== */
+.new-week-section {
+  position: relative;
+  min-height: clamp(460px, 66vh, 660px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #161514;
+}
+
+.new-week-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 24%;
+}
+
+.new-week-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.22) 0%,
+    rgba(0, 0, 0, 0.46) 55%,
+    rgba(0, 0, 0, 0.56) 100%
+  );
+}
+
+.new-week-inner {
+  position: relative;
+  z-index: 2;
+  padding-top: 64px;
+  padding-bottom: 64px;
+  text-align: center;
+  color: #faf8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.new-week-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #faf8f0;
+  transform: scaleY(1.08);
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.26);
+}
+
+.new-week-subtitle {
+  max-width: 44ch;
+  font-size: 0.94rem;
+  color: rgba(250, 248, 240, 0.92);
+  margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   7. Make it Forever — Dual Editorial Promo Banners (1.55fr 1fr Split)
    ========================================================================== */
 .promo-split {
   display: grid;
@@ -1055,44 +1217,172 @@ ul {
 }
 
 /* ==========================================================================
-   9. Minimal Luxury Footer
+   10. Brand Guarantees Strip
+   ========================================================================== */
+.guarantees-section {
+  background-color: var(--bg-canvas);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.guarantees-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.guarantee-item {
+  padding: 40px 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.guarantee-item + .guarantee-item {
+  border-left: 1px solid var(--border-subtle);
+}
+
+.guarantee-icon {
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.guarantee-item h3 {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.guarantee-item p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  max-width: 28ch;
+  line-height: 1.55;
+}
+
+/* ==========================================================================
+   11. Our Services
+   ========================================================================== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.service-media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--bg-elevated);
+  margin-bottom: 6px;
+}
+
+.service-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.service-card:hover .service-media img {
+  transform: scale(1.04);
+}
+
+.service-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.service-card p {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  max-width: 34ch;
+  line-height: 1.6;
+}
+
+.service-cta {
+  margin-top: auto;
+  padding-top: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color var(--transition);
+}
+
+.service-cta:hover {
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   12. Signature Giant Wordmark Footer
    ========================================================================== */
 .site-footer {
   background-color: var(--bg-surface);
   border-top: 1px solid var(--border-subtle);
-  padding: 64px 0 32px;
+  padding: 52px 0 32px;
+}
+
+.footer-giant-wrap {
+  width: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 36px;
+  margin-bottom: 44px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.footer-giant-wordmark {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 15.2vw, 18.5rem);
+  font-size: clamp(2.4rem, 15.2cqi, 18.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  transform: scaleY(1.12);
+  transform-origin: center top;
+  color: #5b5e63;
+  white-space: nowrap;
+  user-select: none;
+}
+
+:root[data-theme="dark"] .footer-giant-wordmark {
+  color: rgba(245, 243, 239, 0.2);
 }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 0.8fr 0.9fr 1.3fr;
-  gap: 40px;
+  grid-template-columns: 1.45fr 1fr 1fr 0.85fr;
+  gap: 36px;
   padding-bottom: 44px;
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.footer-wordmark {
-  display: inline-block;
-  font-family: var(--font-serif);
-  font-size: 1.75rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  margin-bottom: 12px;
-}
-
-.footer-about {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  max-width: 34ch;
-  line-height: 1.65;
-}
-
 .footer-col h3 {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 16px;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 14px;
   color: var(--text-primary);
 }
 
@@ -1122,16 +1412,38 @@ ul {
 
 .newsletter-form {
   display: flex;
-  gap: 8px;
+  align-items: stretch;
 }
 
 .newsletter-form input {
   flex: 1;
   min-width: 0;
-  padding: 11px 14px;
+  height: 44px;
+  padding: 0 14px;
   background-color: var(--bg-canvas);
   border: 1px solid var(--border-strong);
+  border-right: none;
   font-size: 0.84rem;
+}
+
+.newsletter-submit-btn {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--text-primary);
+  color: var(--bg-surface);
+  border: 1px solid var(--text-primary);
+  transition: background-color var(--transition), border-color var(--transition),
+    color var(--transition);
+}
+
+.newsletter-submit-btn:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--text-inverse);
 }
 
 .newsletter-status {
@@ -1151,6 +1463,11 @@ ul {
 
 .footer-bottom {
   padding-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 24px;
   font-size: 0.78rem;
   color: var(--text-muted);
 }
@@ -1592,8 +1909,9 @@ ul {
 }
 
 @media (max-width: 1120px) {
-  .announcement-utility {
-    gap: 6px;
+  .announcement-left,
+  .announcement-right {
+    gap: 8px;
   }
 
   .product-grid,
@@ -1632,8 +1950,8 @@ ul {
     justify-content: center;
   }
 
-  .announcement-controls,
-  .announcement-utility {
+  .announcement-left,
+  .announcement-right {
     display: none;
   }
 
@@ -1663,6 +1981,11 @@ ul {
     scroll-snap-type: x mandatory;
     padding-bottom: 6px;
     scrollbar-width: none;
+  }
+
+  .collection-card {
+    height: auto;
+    aspect-ratio: 3 / 4;
   }
 
   .collection-grid::-webkit-scrollbar,
@@ -1707,6 +2030,25 @@ ul {
     text-align: center;
   }
 
+  .guarantees-grid,
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guarantee-item {
+    padding: 28px 16px;
+  }
+
+  .guarantee-item + .guarantee-item {
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .footer-giant-wrap {
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -1726,15 +2068,14 @@ ul {
   }
 }
 
-@media (max-width: 480px) {
-  .newsletter-form {
-    flex-direction: column;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .has-reveal .reveal-section {
+    opacity: 1;
+    transform: none;
   }
 
   *,

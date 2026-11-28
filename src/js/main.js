@@ -39,9 +39,16 @@
     "shane-cashmere": {
       id: "shane-cashmere",
       name: "Shane Cashmere",
-      price: 219,
+      price: 249,
       categoryKey: "cashmere",
       image: "assets/images/prod-shane-cashmere.jpg",
+    },
+    "isabelle-featherlight": {
+      id: "isabelle-featherlight",
+      name: "Isabelle Featherlight",
+      price: 268,
+      categoryKey: "women",
+      image: "assets/images/prod-isabelle-dress.jpg",
     },
     "elliot-featherlight-polo": {
       id: "elliot-featherlight-polo",
@@ -109,22 +116,22 @@
       "shane-cashmere",
     ],
     trending: [
-      "pilgrim-rib-crew",
-      "mercer-knit-polo",
-      "atelier-cashmere-cardigan",
-      "camila-featherlight",
+      "martine-featherlight",
+      "shane-cashmere",
+      "isabelle-featherlight",
+      "elliot-featherlight-polo",
     ],
     new: [
+      "isabelle-featherlight",
       "elliot-featherlight-polo",
       "solstice-knit-tee",
-      "martine-featherlight",
       "aidan-fisherman",
     ],
     oneoff: [
       "nordic-fisherman-archive",
       "marais-cashmere-edition",
+      "isabelle-featherlight",
       "atelier-cashmere-cardigan",
-      "pilgrim-rib-crew",
     ],
   };
 
@@ -132,7 +139,7 @@
     "elliot-featherlight-polo",
     "martine-featherlight",
     "shane-cashmere",
-    "camila-featherlight",
+    "isabelle-featherlight",
   ];
 
   const state = {
@@ -361,15 +368,19 @@
     return card;
   }
 
-  function renderFeaturedGrid() {
+  function renderFeaturedGrid(animate = false) {
     const grid = document.getElementById("featured-grid");
     if (!grid) return;
     grid.innerHTML = "";
 
     const ids = SHOWCASE_TABS[state.activeTab] || SHOWCASE_TABS.bestseller;
-    ids.forEach((id) => {
+    ids.forEach((id, idx) => {
       const product = PRODUCTS[id];
-      if (product) grid.appendChild(buildProductCard(product));
+      if (!product) return;
+      const card = buildProductCard(product);
+      card.style.setProperty("--stagger", String(idx));
+      if (animate) card.classList.add("is-stagger-in");
+      grid.appendChild(card);
     });
   }
 
@@ -400,7 +411,7 @@
       if (active && moveFocus) tab.focus();
     });
 
-    renderFeaturedGrid();
+    renderFeaturedGrid(true);
   }
 
   function bindShowcaseTabs() {
@@ -1152,8 +1163,38 @@
     window.addEventListener("fashionfable:langchange", updateStatus);
   }
 
+  function initScrollReveal() {
+    const sections = document.querySelectorAll(".reveal-section");
+    if (!sections.length) return;
+
+    const reducedMotion = window.matchMedia?.(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+
+    if (reducedMotion || typeof window.IntersectionObserver !== "function") {
+      sections.forEach((el) => el.classList.add("is-revealed"));
+      return;
+    }
+
+    document.documentElement.classList.add("has-reveal");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-revealed");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -60px 0px", threshold: 0.08 },
+    );
+
+    sections.forEach((el) => observer.observe(el));
+  }
+
   function renderAllDynamic() {
-    renderFeaturedGrid();
+    renderFeaturedGrid(false);
     renderClassicsGrid();
     updateHeaderBadges();
     renderBag();
@@ -1168,6 +1209,7 @@
     bindSearch();
     bindOverlays();
     bindNewsletter();
+    initScrollReveal();
 
     window.addEventListener("fashionfable:langchange", renderAllDynamic);
 
