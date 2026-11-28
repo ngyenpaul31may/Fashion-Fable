@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FashionFable | Luxury Fashion &amp; Editorial Essentials</title>
+    <meta
+      name="description"
+      content="Discover Men's Fall Winter 2024, sustainable cashmere knitwear, and timeless luxury essentials at FashionFable."
+    />
+    <meta
+      property="og:title"
+      content="FashionFable | Luxury Fashion &amp; Editorial Essentials"
+    />
+    <meta
+      property="og:description"
+      content="Discover Men's Fall Winter 2024, sustainable cashmere knitwear, and timeless luxury essentials at FashionFable."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/hero-fw24.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("fashionfable_theme");
+          const theme =
+            saved === "light" || saved === "dark" ? saved : "light";
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch {}
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/i18n.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <!-- =====================================================================
+         1. Top Utility Announcement Bar
+         ===================================================================== -->
+    <div class="announcement-bar">
+      <div class="container announcement-inner">
+        <div class="announcement-spacer" aria-hidden="true"></div>
+
+        <p class="announcement-message">
+          <span data-i18n="announcement.text">FREE SHIPPING ON ORDERS $70+</span>
+          <button
+            type="button"
+            class="announcement-details-btn"
+            data-info-trigger="shipping"
+            data-i18n="announcement.details"
+          >
+            SEE DETAILS
+          </button>
+        </p>
+
+        <div class="announcement-utility">
+          <button
+            type="button"
+            class="utility-link"
+            data-info-trigger="store"
+            data-i18n="announcement.findStore"
+          >
+            Find a Store
+          </button>
+          <span class="utility-sep" aria-hidden="true">|</span>
+          <button
+            type="button"
+            class="utility-link"
+            data-info-trigger="help"
+            data-i18n="announcement.help"
+          >
+            Help
+          </button>
+          <span class="utility-sep" aria-hidden="true">|</span>
+          <button
+            type="button"
+            class="utility-link"
+            data-info-trigger="login"
+            data-i18n="announcement.login"
+          >
+            Log in
+          </button>
+          <span class="utility-sep" aria-hidden="true">|</span>
+          <button
+            type="button"
+            class="utility-link"
+            data-info-trigger="signup"
+            data-i18n="announcement.signup"
+          >
+            Sign up
+          </button>
+
+          <div
+            class="lang-switcher"
+            role="group"
+            aria-label="Language switcher"
+            data-i18n-aria="nav.langLabel"
+          >
+            <button
+              type="button"
+              class="lang-btn is-active"
+              data-lang-btn="en"
+              aria-pressed="true"
+            >
+              EN
+            </button>
+            <span class="utility-sep" aria-hidden="true">/</span>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang-btn="vi"
+              aria-pressed="false"
+            >
+              VI
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="Switch to dark theme"
+          >
+            <span data-theme-label>Dark</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         2. Sticky Solid Black Navigation Bar
+         ===================================================================== -->
+    <header class="site-header" id="site-header">
+      <div class="container navbar-inner">
+        <div class="navbar-left">
+          <button
+            type="button"
+            class="nav-icon-btn nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Open navigation menu"
+            data-i18n-aria="nav.menuOpen"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M3 6.5H21M3 12H21M3 17.5H21"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="square"
+              />
+            </svg>
+          </button>
+
+          <nav
+            class="primary-nav"
+            aria-label="Primary navigation"
+            data-i18n-aria="nav.primaryLabel"
+          >
+            <a
+              href="#featured"
+              class="nav-link"
+              data-tab-jump="new"
+              data-i18n="nav.newArrivals"
+            >
+              NEW ARRIVALS
+            </a>
+            <a href="#collections" class="nav-link" data-i18n="nav.men">MEN</a>
+            <a href="#collections" class="nav-link" data-i18n="nav.women">
+              WOMEN
+            </a>
+            <a href="#collections" class="nav-link" data-i18n="nav.kids">KIDS</a>
+            <a
+              href="#editorial"
+              class="nav-link nav-link-sale"
+              data-i18n="nav.sale"
+            >
+              SALE
+            </a>
+          </nav>
+        </div>
+
+        <a
+          href="#home"
+          class="brand-wordmark"
+          aria-label="FashionFable Home"
+          data-i18n-aria="nav.homeAria"
+        >
+          FashionFable
+        </a>
+
+        <div class="navbar-right">
+          <div class="search-box" id="desktop-search-box">
+            <svg
+              class="search-icon"
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+              <path
+                d="M20 20L16.2 16.2"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <input
+              type="search"
+              class="search-input"
+              id="desktop-search-input"
+              placeholder="Search"
+              autocomplete="off"
+              data-search-input
+              data-i18n-placeholder="nav.searchPlaceholder"
+              data-i18n-aria="nav.searchAria"
+              aria-label="Search products"
+            />
+            <div
+              class="search-dropdown"
+              id="desktop-search-results"
+              role="region"
+              aria-label="Search results"
+              data-i18n-aria="nav.searchResultsLabel"
+              hidden
+            ></div>
+          </div>
+
+          <button
+            type="button"
+            class="nav-icon-btn mobile-search-toggle"
+            id="mobile-search-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-search-bar"
+            aria-label="Toggle search bar"
+            data-i18n-aria="nav.searchToggle"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M20 20L16.2 16.2"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="nav-icon-btn wishlist-nav-btn"
+            id="wishlist-trigger"
+            aria-label="Open wishlist"
+            data-i18n-aria="nav.wishlistAria"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M12 20.5L10.55 19.18C5.4 14.51 2 11.43 2 7.65C2 4.57 4.42 2.2 7.5 2.2C9.24 2.2 10.91 3.01 12 4.29C13.09 3.01 14.76 2.2 16.5 2.2C19.58 2.2 22 4.57 22 7.65C22 11.43 18.6 14.51 13.45 19.19L12 20.5Z"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="icon-badge" id="wishlist-count" hidden>0</span>
+          </button>
+
+          <button
+            type="button"
+            class="nav-icon-btn"
+            id="bag-trigger"
+            aria-label="Open shopping bag"
+            data-i18n-aria="nav.bagAria"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M6 8H18L19.2 20.5H4.8L6 8Z"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9 8V6.2C9 4.54 10.34 3.2 12 3.2C13.66 3.2 15 4.54 15 6.2V8"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span class="icon-badge" id="bag-count" hidden>0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Bar -->
+      <div class="mobile-search-bar" id="mobile-search-bar" hidden>
+        <div class="container">
+          <div class="search-box search-box-mobile">
+            <svg
+              class="search-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+              <path
+                d="M20 20L16.2 16.2"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <input
+              type="search"
+              class="search-input"
+              id="mobile-search-input"
+              placeholder="Search"
+              autocomplete="off"
+              data-search-input
+              data-i18n-placeholder="nav.searchPlaceholder"
+              data-i18n-aria="nav.searchAria"
+              aria-label="Search products"
+            />
+            <div
+              class="search-dropdown"
+              id="mobile-search-results"
+              role="region"
+              aria-label="Search results"
+              data-i18n-aria="nav.searchResultsLabel"
+              hidden
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <div class="container mobile-drawer-inner">
+          <div class="mobile-drawer-links">
+            <a href="#featured" data-tab-jump="new" data-i18n="nav.newArrivals">
+              NEW ARRIVALS
+            </a>
+            <a href="#collections" data-i18n="nav.men">MEN</a>
+            <a href="#collections" data-i18n="nav.women">WOMEN</a>
+            <a href="#collections" data-i18n="nav.kids">KIDS</a>
+            <a href="#editorial" data-i18n="nav.sale">SALE</a>
+          </div>
+
+          <div class="mobile-drawer-utilities">
+            <button type="button" data-info-trigger="store" data-i18n="announcement.findStore">
+              Find a Store
+            </button>
+            <button type="button" data-info-trigger="help" data-i18n="announcement.help">
+              Help
+            </button>
+            <button type="button" data-info-trigger="login" data-i18n="announcement.login">
+              Log in
+            </button>
+            <button type="button" data-info-trigger="signup" data-i18n="announcement.signup">
+              Sign up
+            </button>
+            <button type="button" id="mobile-wishlist-trigger" data-i18n="modal.wishlistTitle">
+              Your Wishlist
+            </button>
+          </div>
+
+          <div class="mobile-drawer-controls">
+            <div
+              class="lang-switcher"
+              role="group"
+              aria-label="Language switcher"
+              data-i18n-aria="nav.langLabel"
+            >
+              <button
+                type="button"
+                class="lang-btn is-active"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <span class="utility-sep" aria-hidden="true">/</span>
+              <button
+                type="button"
+                class="lang-btn"
+                data-lang-btn="vi"
+                aria-pressed="false"
+              >
+                VI
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="theme-toggle"
+              data-theme-toggle
+              aria-pressed="false"
+              aria-label="Switch to dark theme"
+            >
+              <span data-theme-label>Dark</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- =====================================================================
+           3. Full-Bleed Editorial Hero
+           ===================================================================== -->
+      <section class="hero-section" id="home">
+        <img
+          src="assets/images/hero-fw24.jpg"
+          alt="Men's Fall Winter 2024 editorial campaign"
+          class="hero-bg"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="hero-overlay">
+          <div class="hero-wordmark-wrap">
+            <h1 class="hero-wordmark">FashionFable</h1>
+          </div>
+
+          <div class="hero-bottom">
+            <p class="hero-subtitle" data-i18n="hero.title">
+              Men's Fall Winter 2024
+            </p>
+            <a href="#collections" class="btn-editorial">
+              <span data-i18n="hero.cta">EXPLORE THE COLLECTION</span>
+              <span aria-hidden="true">&rsaquo;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           4. Explore Our Collection
+           ===================================================================== -->
+      <section class="section" id="collections">
+        <div class="container">
+          <h2 class="section-heading" data-i18n="collections.heading">
+            Explore Our Collection
+          </h2>
+
+          <div class="collection-grid">
+            <article class="collection-card">
+              <img
+                src="assets/images/col-men.jpg"
+                alt="Men's Collection"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="card-gradient" aria-hidden="true"></div>
+              <div class="collection-card-content">
+                <h3 data-i18n="collections.menTitle">Men's Collection</h3>
+                <p data-i18n="collections.menDesc">
+                  Explore timeless styles crafted for men.
+                </p>
+                <a
+                  href="#featured"
+                  class="btn-editorial btn-editorial-sm"
+                  data-tab-jump="bestseller"
+                >
+                  <span data-i18n="collections.shopNow">SHOP NOW</span>
+                  <span aria-hidden="true">&rsaquo;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="collection-card">
+              <img
+                src="assets/images/col-women.jpg"
+                alt="Women's Collection"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="card-gradient" aria-hidden="true"></div>
+              <div class="collection-card-content">
+                <h3 data-i18n="collections.womenTitle">Women's Collection</h3>
+                <p data-i18n="collections.womenDesc">
+                  Empowering style for modern, elegant women.
+                </p>
+                <a
+                  href="#featured"
+                  class="btn-editorial btn-editorial-sm"
+                  data-tab-jump="trending"
+                >
+                  <span data-i18n="collections.shopNow">SHOP NOW</span>
+                  <span aria-hidden="true">&rsaquo;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="collection-card">
+              <img
+                src="assets/images/col-kids.jpg"
+                alt="Kid's Collection"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="card-gradient" aria-hidden="true"></div>
+              <div class="collection-card-content">
+                <h3 data-i18n="collections.kidsTitle">Kid's Collection</h3>
+                <p data-i18n="collections.kidsDesc">
+                  Discover playful, trendy outfits for little ones.
+                </p>
+                <a
+                  href="#featured"
+                  class="btn-editorial btn-editorial-sm"
+                  data-tab-jump="new"
+                >
+                  <span data-i18n="collections.shopNow">SHOP NOW</span>
+                  <span aria-hidden="true">&rsaquo;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           5. Tabbed Product Showcase
+           ===================================================================== -->
+      <section class="section" id="featured">
+        <div class="container">
+          <div
+            class="showcase-tabs"
+            role="tablist"
+            aria-label="Product showcase categories"
+            data-i18n-aria="featured.tablistLabel"
+          >
+            <button
+              type="button"
+              class="showcase-tab is-active"
+              role="tab"
+              id="tab-bestseller"
+              aria-selected="true"
+              aria-controls="featured-tabpanel"
+              tabindex="0"
+              data-showcase-tab="bestseller"
+              data-i18n="featured.tabs.bestseller"
+            >
+              Best Seller
+            </button>
+            <button
+              type="button"
+              class="showcase-tab"
+              role="tab"
+              id="tab-trending"
+              aria-selected="false"
+              aria-controls="featured-tabpanel"
+              tabindex="-1"
+              data-showcase-tab="trending"
+              data-i18n="featured.tabs.trending"
+            >
+              Trending
+            </button>
+            <button
+              type="button"
+              class="showcase-tab"
+              role="tab"
+              id="tab-new"
+              aria-selected="false"
+              aria-controls="featured-tabpanel"
+              tabindex="-1"
+              data-showcase-tab="new"
+              data-i18n="featured.tabs.new"
+            >
+              New
+            </button>
+            <button
+              type="button"
+              class="showcase-tab"
+              role="tab"
+              id="tab-oneoff"
+              aria-selected="false"
+              aria-controls="featured-tabpanel"
+              tabindex="-1"
+              data-showcase-tab="oneoff"
+              data-i18n="featured.tabs.oneoff"
+            >
+              One off
+            </button>
+          </div>
+
+          <div
+            id="featured-tabpanel"
+            role="tabpanel"
+            aria-labelledby="tab-bestseller"
+          >
+            <div class="product-grid" id="featured-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           6. Dual Editorial Promo Banners
+           ===================================================================== -->
+      <section class="section section-tight" id="editorial">
+        <div class="container">
+          <div class="promo-split">
+            <article class="promo-banner">
+              <img
+                src="assets/images/promo-pilgrim.jpg"
+                alt="Pilgrim Favorites editorial"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="card-gradient" aria-hidden="true"></div>
+              <div class="promo-banner-content">
+                <h2 data-i18n="editorial.pilgrimTitle">Pilgrim Favorites</h2>
+                <p data-i18n="editorial.pilgrimDesc">
+                  Shop our Tees, Sweatshirts &amp; More.
+                </p>
+                <a
+                  href="#featured"
+                  class="btn-editorial btn-editorial-sm"
+                  data-tab-jump="trending"
+                >
+                  <span data-i18n="editorial.shopNow">SHOP NOW</span>
+                  <span aria-hidden="true">&rsaquo;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="promo-banner">
+              <img
+                src="assets/images/promo-choose.jpg"
+                alt="Choose Yourself seasonal offer"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="card-gradient" aria-hidden="true"></div>
+              <div class="promo-banner-content">
+                <h2 data-i18n="editorial.chooseTitle">Choose Yourself</h2>
+                <p data-i18n="editorial.chooseDesc">
+                  Discounts Reaching 50% Available!
+                </p>
+                <a
+                  href="#featured"
+                  class="btn-editorial btn-editorial-sm"
+                  data-tab-jump="oneoff"
+                >
+                  <span data-i18n="editorial.shopNow">SHOP NOW</span>
+                  <span aria-hidden="true">&rsaquo;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           7. Shop by Classics
+           ===================================================================== -->
+      <section class="section" id="classics">
+        <div class="container">
+          <h2 class="section-heading" data-i18n="classics.heading">
+            Shop by Classics
+          </h2>
+          <div class="classics-grid" id="classics-grid"></div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           8. Full-Width Sustainability Banner
+           ===================================================================== -->
+      <section class="mission-section" id="mission">
+        <img
+          src="assets/images/banner-sustainable.jpg"
+          alt="Sustainable luxury fabrics and atelier craft"
+          class="mission-bg"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="mission-scrim" aria-hidden="true"></div>
+        <div class="container mission-inner">
+          <div class="mission-content">
+            <h2 data-i18n="mission.heading">Sustainable luxury for all</h2>
+            <p data-i18n="mission.subtitle">
+              Here's how we bring you high-quality products with minimal
+              environmental impact.
+            </p>
+            <button
+              type="button"
+              class="btn-editorial btn-editorial-sm"
+              data-info-trigger="mission"
+            >
+              <span data-i18n="mission.cta">OUR MISSION</span>
+              <span aria-hidden="true">&rsaquo;</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         9. Minimal Luxury Footer
+         ===================================================================== -->
+    <footer class="site-footer" id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-wordmark">FashionFable</a>
+            <p class="footer-about" data-i18n="footer.about">
+              Timeless knitwear, refined tailoring, and responsibly sourced
+              natural fibers crafted for enduring everyday luxury.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.shopHeading">SHOP</h3>
+            <ul>
+              <li>
+                <a href="#featured" data-tab-jump="new" data-i18n="nav.newArrivals">
+                  NEW ARRIVALS
+                </a>
+              </li>
+              <li><a href="#collections" data-i18n="nav.men">MEN</a></li>
+              <li><a href="#collections" data-i18n="nav.women">WOMEN</a></li>
+              <li><a href="#collections" data-i18n="nav.kids">KIDS</a></li>
+              <li><a href="#classics" data-i18n="classics.heading">Shop by Classics</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.careHeading">CLIENT CARE</h3>
+            <ul>
+              <li>
+                <button
+                  type="button"
+                  data-info-trigger="shipping"
+                  data-i18n="footer.shipping"
+                >
+                  Shipping &amp; Delivery
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  data-info-trigger="help"
+                  data-i18n="footer.returns"
+                >
+                  Returns &amp; Exchanges
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  data-info-trigger="mission"
+                  data-i18n="footer.sustainability"
+                >
+                  Sustainability
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  data-info-trigger="store"
+                  data-i18n="footer.contact"
+                >
+                  Contact Atelier
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-newsletter">
+            <h3 data-i18n="footer.newsletterHeading">JOIN THE FABLE</h3>
+            <p data-i18n="footer.newsletterDesc">
+              Receive private previews, seasonal lookbooks, and atelier
+              invitations.
+            </p>
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <input
+                type="email"
+                id="newsletter-email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                data-i18n-placeholder="footer.newsletterPlaceholder"
+                data-i18n-aria="footer.newsletterPlaceholder"
+                aria-label="Enter your email"
+              />
+              <button
+                type="submit"
+                class="btn-dark"
+                data-i18n="footer.newsletterBtn"
+              >
+                SUBSCRIBE
+              </button>
+            </form>
+            <p class="newsletter-status" id="newsletter-status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="footer.copyright">
+            © 2026 FashionFable. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =====================================================================
+         10. Product Quick-View Modal
+         ===================================================================== -->
+    <div
+      class="modal-backdrop"
+      id="quickview-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="qv-title"
+      hidden
+    >
+      <div class="modal-dialog qv-dialog">
+        <button
+          type="button"
+          class="modal-close"
+          id="qv-close-btn"
+          aria-label="Close"
+          data-i18n-aria="modal.close"
+        >
+          &times;
+        </button>
+
+        <div class="qv-media">
+          <img id="qv-image" src="assets/images/prod-camila-knit.jpg" alt="" />
+        </div>
+
+        <div class="qv-body">
+          <span class="qv-category" id="qv-category"></span>
+          <h2 class="qv-title" id="qv-title"></h2>
+          <p class="qv-price" id="qv-price"></p>
+          <p class="qv-desc" id="qv-desc"></p>
+
+          <div class="qv-size-block">
+            <span
+              class="qv-size-label"
+              id="qv-size-label"
+              data-i18n="modal.sizeLabel"
+            >
+              SELECT SIZE
+            </span>
+            <div
+              class="size-picker"
+              id="qv-sizes"
+              role="group"
+              aria-labelledby="qv-size-label"
+            >
+              <button type="button" class="size-btn" data-size="XS" aria-pressed="false">XS</button>
+              <button type="button" class="size-btn" data-size="S" aria-pressed="false">S</button>
+              <button type="button" class="size-btn is-selected" data-size="M" aria-pressed="true">M</button>
+              <button type="button" class="size-btn" data-size="L" aria-pressed="false">L</button>
+              <button type="button" class="size-btn" data-size="XL" aria-pressed="false">XL</button>
+            </div>
+          </div>
+
+          <div class="qv-actions">
+            <button type="button" class="btn-dark btn-full" id="qv-add-btn">
+              ADD TO BAG
+            </button>
+            <button type="button" class="btn-outline btn-full" id="qv-wishlist-btn">
+              SAVE TO WISHLIST
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         11. Slide-Over Shopping Bag Drawer
+         ===================================================================== -->
+    <div
+      class="drawer-backdrop"
+      id="bag-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="bag-title"
+      hidden
+    >
+      <div class="bag-panel">
+        <div class="bag-header">
+          <h2 id="bag-title" data-i18n="bag.title">Shopping Bag</h2>
+          <button
+            type="button"
+            class="modal-close modal-close-inline"
+            id="bag-close-btn"
+            aria-label="Close"
+            data-i18n-aria="modal.close"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="shipping-meter">
+          <p class="shipping-meter-text" id="shipping-meter-text"></p>
+          <div class="shipping-bar-track" aria-hidden="true">
+            <div class="shipping-bar-fill" id="shipping-bar-fill"></div>
+          </div>
+        </div>
+
+        <p class="bag-status" id="bag-status" aria-live="polite" hidden></p>
+
+        <div class="bag-items" id="bag-items"></div>
+
+        <div class="bag-footer" id="bag-footer">
+          <div class="bag-subtotal-row">
+            <span data-i18n="bag.subtotal">Subtotal</span>
+            <strong id="bag-subtotal">$0.00</strong>
+          </div>
+          <button
+            type="button"
+            class="btn-dark btn-full"
+            id="bag-checkout-btn"
+            data-i18n="bag.checkout"
+          >
+            PROCEED TO CHECKOUT
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         12. Shared Info & Wishlist Modal
+         ===================================================================== -->
+    <div
+      class="modal-backdrop"
+      id="info-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="info-modal-title"
+      hidden
+    >
+      <div class="modal-dialog info-dialog">
+        <button
+          type="button"
+          class="modal-close"
+          id="info-close-btn"
+          aria-label="Close"
+          data-i18n-aria="modal.close"
+        >
+          &times;
+        </button>
+
+        <h2 class="info-modal-title" id="info-modal-title"></h2>
+        <div class="info-modal-body" id="info-modal-body"></div>
+      </div>
+    </div>
+  </body>
+</html>

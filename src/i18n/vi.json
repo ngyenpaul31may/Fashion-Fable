@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "FashionFable | Thời Trang Cao Cấp & Ấn Phẩm Biên Tập",
+    "description": "Khám phá bộ sưu tập Thu Đông 2024 cho nam, len cashmere bền vững và trang phục tinh tuyển vượt thời gian tại FashionFable."
+  },
+  "theme": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "switchToDark": "Chuyển sang giao diện tối",
+    "switchToLight": "Chuyển sang giao diện sáng"
+  },
+  "announcement": {
+    "text": "MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN TỪ $70+",
+    "details": "XEM CHI TIẾT",
+    "findStore": "Tìm cửa hàng",
+    "help": "Trợ giúp",
+    "login": "Đăng nhập",
+    "signup": "Đăng ký"
+  },
+  "nav": {
+    "primaryLabel": "Điều hướng chính",
+    "langLabel": "Chuyển đổi ngôn ngữ",
+    "homeAria": "Trang chủ FashionFable",
+    "newArrivals": "HÀNG MỚI VỀ",
+    "men": "NAM",
+    "women": "NỮ",
+    "kids": "TRẺ EM",
+    "sale": "ƯU ĐÃI",
+    "searchPlaceholder": "Tìm kiếm",
+    "searchAria": "Tìm kiếm sản phẩm",
+    "searchToggle": "Mở thanh tìm kiếm",
+    "wishlistAria": "Mở danh sách yêu thích",
+    "bagAria": "Mở giỏ hàng",
+    "menuOpen": "Mở menu điều hướng",
+    "menuClose": "Đóng menu điều hướng",
+    "noResults": "Không tìm thấy sản phẩm phù hợp.",
+    "searchResultsLabel": "Kết quả tìm kiếm"
+  },
+  "hero": {
+    "title": "Thu Đông Nam 2024",
+    "cta": "KHÁM PHÁ BỘ SƯU TẬP"
+  },
+  "collections": {
+    "heading": "Khám Phá Bộ Sưu Tập",
+    "shopNow": "MUA NGAY",
+    "menTitle": "Bộ Sưu Tập Nam",
+    "menDesc": "Khám phá phong cách vượt thời gian dành cho phái mạnh.",
+    "womenTitle": "Bộ Sưu Tập Nữ",
+    "womenDesc": "Tôn vinh khí chất thanh lịch của người phụ nữ hiện đại.",
+    "kidsTitle": "Bộ Sưu Tập Trẻ Em",
+    "kidsDesc": "Những thiết kế tươi vui và tinh tế cho các bé."
+  },
+  "featured": {
+    "tablistLabel": "Danh mục sản phẩm nổi bật",
+    "tabs": {
+      "bestseller": "Bán chạy",
+      "trending": "Xu hướng",
+      "new": "Mới ra mắt",
+      "oneoff": "Phiên bản giới hạn"
+    },
+    "quickView": "XEM NHANH",
+    "addWishlist": "Lưu vào yêu thích",
+    "removeWishlist": "Xóa khỏi yêu thích"
+  },
+  "editorial": {
+    "pilgrimTitle": "Pilgrim Favorites",
+    "pilgrimDesc": "Khám phá Áo thun, Sweatshirt & hơn thế nữa.",
+    "chooseTitle": "Choose Yourself",
+    "chooseDesc": "Ưu đãi hấp dẫn lên đến 50%!",
+    "shopNow": "MUA NGAY"
+  },
+  "classics": {
+    "heading": "Thiết Kế Kinh Điển"
+  },
+  "mission": {
+    "heading": "Xa xỉ bền vững cho mọi người",
+    "subtitle": "Cách chúng tôi mang đến những thiết kế chất lượng cao với tác động môi trường tối thiểu.",
+    "cta": "SỨ MỆNH CỦA CHÚNG TÔI"
+  },
+  "footer": {
+    "about": "Đồ len tinh xảo, phom dáng chuẩn mực và sợi tự nhiên truy xuất nguồn gốc cho trải nghiệm xa xỉ bền vững mỗi ngày.",
+    "shopHeading": "MUA SẮM",
+    "careHeading": "CHĂM SÓC KHÁCH HÀNG",
+    "newsletterHeading": "ĐĂNG KÝ BẢN TIN",
+    "newsletterDesc": "Nhận thông tin bộ sưu tập mới, lookbook theo mùa và lời mời sự kiện riêng tư.",
+    "newsletterPlaceholder": "Nhập email của bạn",
+    "newsletterBtn": "ĐĂNG KÝ",
+    "newsletterInvalid": "Vui lòng nhập địa chỉ email hợp lệ.",
+    "newsletterSuccess": "Cảm ơn bạn đã đăng ký nhận tin từ FashionFable.",
+    "shipping": "Vận chuyển & Giao nhận",
+    "returns": "Đổi trả & Hoàn tiền",
+    "sustainability": "Phát triển bền vững",
+    "contact": "Liên hệ Atelier",
+    "copyright": "© 2026 FashionFable. Bảo lưu mọi quyền."
+  },
+  "modal": {
+    "close": "Đóng",
+    "sizeLabel": "CHỌN KÍCH CỠ",
+    "addToBag": "THÊM VÀO GIỎ",
+    "saveWishlist": "LƯU YÊU THÍCH",
+    "savedWishlist": "ĐÃ LƯU YÊU THÍCH",
+    "wishlistTitle": "Danh Sách Yêu Thích",
+    "wishlistEmpty": "Danh sách yêu thích đang trống. Nhấn vào biểu tượng trái tim trên sản phẩm để lưu lại.",
+    "viewItem": "XEM NHANH",
+    "remove": "Xóa"
+  },
+  "bag": {
+    "title": "Giỏ Hàng",
+    "empty": "Giỏ hàng của bạn hiện đang trống.",
+    "continueShopping": "TIẾP TỤC MUA SẮM",
+    "freeShippingUnlocked": "Bạn đã mở khóa miễn phí vận chuyển!",
+    "freeShippingRemaining": "Mua thêm {amount} để được miễn phí vận chuyển ($70+).",
+    "subtotal": "Tạm tính",
+    "checkout": "TIẾN HÀNH THANH TOÁN",
+    "checkoutSuccess": "Cảm ơn bạn. Đơn hàng thử nghiệm đã được ghi nhận.",
+    "remove": "Xóa",
+    "size": "Cỡ",
+    "qtyDecrease": "Giảm số lượng",
+    "qtyIncrease": "Tăng số lượng"
+  },
+  "info": {
+    "shipping": {
+      "title": "Chi Tiết Miễn Phí Vận Chuyển",
+      "body": "Mọi đơn hàng từ $70 trở lên đều được miễn phí giao hàng tiêu chuẩn trung hòa carbon trên toàn khu vực.",
+      "b1": "Giao hàng tiêu chuẩn: 3–5 ngày làm việc (Miễn phí cho đơn từ $70+).",
+      "b2": "Chuyển phát nhanh: 1–2 ngày làm việc kèm mã theo dõi chi tiết.",
+      "b3": "Miễn phí đổi trả và đổi kích cỡ trong 30 ngày cho sản phẩm còn nguyên tem."
+    },
+    "mission": {
+      "title": "Sứ Mệnh Phát Triển Bền Vững",
+      "body": "Mỗi thiết kế của FashionFable được dệt từ cashmere Mông Cổ hạng A truy xuất nguồn gốc, cotton hữu cơ và len merino tuyển chọn.",
+      "b1": "100% sợi tự nhiên có chứng nhận phúc lợi động vật quốc tế.",
+      "b2": "Quy trình nhuộm ít tác động tái sử dụng đến 85% lượng nước.",
+      "b3": "Sản xuất số lượng nhỏ nhằm tạo ra trang phục bền đẹp qua nhiều thập kỷ."
+    },
+    "store": {
+      "title": "Hệ Thống Boutique FashionFable",
+      "body": "Trải nghiệm trực tiếp chất liệu và dịch vụ tư vấn phong cách riêng tại các cửa hàng flagship.",
+      "b1": "New York — 142 Mercer Street, SoHo (Thứ 2–CN, 10:00–19:00).",
+      "b2": "Paris — 28 Rue des Francs-Bourgeois, Le Marais (Thứ 2–Thứ 7, 10:00–19:00).",
+      "b3": "TP. Hồ Chí Minh — 64 Đồng Khởi, Quận 1 (Hàng ngày, 10:00–21:00)."
+    },
+    "help": {
+      "title": "Dịch Vụ Tư Vấn & Chăm Sóc",
+      "body": "Đội ngũ chuyên viên phong cách và bảo quản trang phục luôn sẵn sàng hỗ trợ chọn cỡ và đơn hàng mỗi ngày.",
+      "b1": "Email: concierge@fashionfable.example",
+      "b2": "Bảo quản: Giặt tay nước lạnh hoặc giặt khô sinh thái cho len cashmere.",
+      "b3": "Hỗ trợ tư vấn trực tiếp: Thứ 2–CN, 9:00–20:00."
+    },
+    "login": {
+      "title": "Đăng Nhập Thành Viên",
+      "body": "Truy cập danh sách yêu thích, lịch sử đơn hàng và lịch hẹn tư vấn riêng trong phiên trải nghiệm này.",
+      "b1": "Danh sách yêu thích và giỏ hàng được lưu tự động trên trình duyệt của bạn.",
+      "b2": "Xác thực tài khoản đầy đủ sẽ được tích hợp ở giai đoạn kết nối backend.",
+      "b3": "Cần hỗ trợ đơn hàng? Liên hệ bộ phận Chăm sóc Khách hàng bất cứ lúc nào."
+    },
+    "signup": {
+      "title": "Tạo Tài Khoản FashionFable",
+      "body": "Trở thành thành viên FashionFable Insider để nhận quyền truy cập sớm các bộ sưu tập giới hạn One-Off.",
+      "b1": "Miễn phí chuyển phát nhanh cho đơn hàng đầu tiên trong mùa.",
+      "b2": "Ưu tiên xem trước 24 giờ cho các mẫu dệt kim giới hạn.",
+      "b3": "Đăng ký nhận bản tin ở cuối trang để nhận thư mời sự kiện atelier."
+    }
+  },
+  "products": {
+    "categories": {
+      "knitwear": "Đồ Len Siêu Nhẹ",
+      "cashmere": "Cashmere Nguyên Chất",
+      "polo": "Áo Polo Dệt Kim",
+      "essentials": "Trang Phục Thiết Yếu",
+      "limited": "Phiên Bản Giới Hạn"
+    },
+    "camila-featherlight": {
+      "desc": "Áo len sợi mảnh siêu nhẹ dệt từ cashmere bền vững với cổ tròn bo gân thanh thoát."
+    },
+    "aidan-fisherman": {
+      "desc": "Áo len dệt gân fisherman cổ điển kết hợp merino và cashmere mềm mại, giữ ấm tốt và đứng phom."
+    },
+    "emelie-featherlight": {
+      "desc": "Áo thun dệt kim tay ngắn siêu mịn, dễ dàng mặc riêng hoặc phối lớp tinh tế cùng áo khoác."
+    },
+    "shane-cashmere": {
+      "desc": "Áo len cổ tròn cashmere hạng A dệt hai sợi đặc trưng với đường vai mềm mại bền bỉ theo thời gian."
+    },
+    "elliot-featherlight-polo": {
+      "desc": "Áo polo dệt kim tay dài cổ mở thoáng nhẹ, tôn nét lịch lãm hiện đại."
+    },
+    "martine-featherlight": {
+      "desc": "Áo cardigan cài nút phom suông nhẹ nhàng với khuy corozo đồng màu và cổ tay bo gọn."
+    },
+    "pilgrim-rib-crew": {
+      "desc": "Áo len gân dày dặn từ cotton hữu cơ pha cashmere mang cảm hứng tối giản phóng khoáng."
+    },
+    "mercer-knit-polo": {
+      "desc": "Áo polo dệt kim đứng phom từ sợi thoáng khí, linh hoạt từ công sở đến tiệc tối."
+    },
+    "atelier-cashmere-cardigan": {
+      "desc": "Áo cardigan rủ mềm với túi trước sâu, là lớp khoác hoàn hảo cho mọi mùa."
+    },
+    "solstice-knit-tee": {
+      "desc": "Thiết kế áo dệt kim ngắn tay tối giản không đường may, êm ái như làn da thứ hai."
+    },
+    "nordic-fisherman-archive": {
+      "desc": "Mẫu len fisherman sản xuất số lượng nhỏ từ len nguyên bản không tẩy nhuộm, phom dáng kiến trúc."
+    },
+    "marais-cashmere-edition": {
+      "desc": "Phiên bản cashmere giới hạn hoàn thiện thủ công với đường nối chỉ kiểu Pháp tinh xảo."
+    }
+  }
+}

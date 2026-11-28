@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "FashionFable | Luxury Fashion & Editorial Essentials",
+    "description": "Discover Men's Fall Winter 2024, sustainable cashmere knitwear, and timeless luxury essentials at FashionFable."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "switchToDark": "Switch to dark theme",
+    "switchToLight": "Switch to light theme"
+  },
+  "announcement": {
+    "text": "FREE SHIPPING ON ORDERS $70+",
+    "details": "SEE DETAILS",
+    "findStore": "Find a Store",
+    "help": "Help",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "nav": {
+    "primaryLabel": "Primary navigation",
+    "langLabel": "Language switcher",
+    "homeAria": "FashionFable Home",
+    "newArrivals": "NEW ARRIVALS",
+    "men": "MEN",
+    "women": "WOMEN",
+    "kids": "KIDS",
+    "sale": "SALE",
+    "searchPlaceholder": "Search",
+    "searchAria": "Search products",
+    "searchToggle": "Toggle search bar",
+    "wishlistAria": "Open wishlist",
+    "bagAria": "Open shopping bag",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "noResults": "No matching pieces found.",
+    "searchResultsLabel": "Search results"
+  },
+  "hero": {
+    "title": "Men's Fall Winter 2024",
+    "cta": "EXPLORE THE COLLECTION"
+  },
+  "collections": {
+    "heading": "Explore Our Collection",
+    "shopNow": "SHOP NOW",
+    "menTitle": "Men's Collection",
+    "menDesc": "Explore timeless styles crafted for men.",
+    "womenTitle": "Women's Collection",
+    "womenDesc": "Empowering style for modern, elegant women.",
+    "kidsTitle": "Kid's Collection",
+    "kidsDesc": "Discover playful, trendy outfits for little ones."
+  },
+  "featured": {
+    "tablistLabel": "Product showcase categories",
+    "tabs": {
+      "bestseller": "Best Seller",
+      "trending": "Trending",
+      "new": "New",
+      "oneoff": "One off"
+    },
+    "quickView": "QUICK VIEW",
+    "addWishlist": "Save to wishlist",
+    "removeWishlist": "Remove from wishlist"
+  },
+  "editorial": {
+    "pilgrimTitle": "Pilgrim Favorites",
+    "pilgrimDesc": "Shop our Tees, Sweatshirts & More.",
+    "chooseTitle": "Choose Yourself",
+    "chooseDesc": "Discounts Reaching 50% Available!",
+    "shopNow": "SHOP NOW"
+  },
+  "classics": {
+    "heading": "Shop by Classics"
+  },
+  "mission": {
+    "heading": "Sustainable luxury for all",
+    "subtitle": "Here's how we bring you high-quality products with minimal environmental impact.",
+    "cta": "OUR MISSION"
+  },
+  "footer": {
+    "about": "Timeless knitwear, refined tailoring, and responsibly sourced natural fibers crafted for enduring everyday luxury.",
+    "shopHeading": "SHOP",
+    "careHeading": "CLIENT CARE",
+    "newsletterHeading": "JOIN THE FABLE",
+    "newsletterDesc": "Receive private previews, seasonal lookbooks, and atelier invitations.",
+    "newsletterPlaceholder": "Enter your email",
+    "newsletterBtn": "SUBSCRIBE",
+    "newsletterInvalid": "Please enter a valid email address.",
+    "newsletterSuccess": "Thank you for subscribing to FashionFable.",
+    "shipping": "Shipping & Delivery",
+    "returns": "Returns & Exchanges",
+    "sustainability": "Sustainability",
+    "contact": "Contact Atelier",
+    "copyright": "© 2026 FashionFable. All rights reserved."
+  },
+  "modal": {
+    "close": "Close",
+    "sizeLabel": "SELECT SIZE",
+    "addToBag": "ADD TO BAG",
+    "saveWishlist": "SAVE TO WISHLIST",
+    "savedWishlist": "SAVED IN WISHLIST",
+    "wishlistTitle": "Your Wishlist",
+    "wishlistEmpty": "Your wishlist is currently empty. Tap the heart on any piece to save it for later.",
+    "viewItem": "QUICK VIEW",
+    "remove": "Remove"
+  },
+  "bag": {
+    "title": "Shopping Bag",
+    "empty": "Your shopping bag is currently empty.",
+    "continueShopping": "CONTINUE SHOPPING",
+    "freeShippingUnlocked": "You've unlocked complimentary shipping!",
+    "freeShippingRemaining": "Add {amount} more for complimentary shipping ($70+).",
+    "subtotal": "Subtotal",
+    "checkout": "PROCEED TO CHECKOUT",
+    "checkoutSuccess": "Thank you. Your demo order has been placed.",
+    "remove": "Remove",
+    "size": "Size",
+    "qtyDecrease": "Decrease quantity",
+    "qtyIncrease": "Increase quantity"
+  },
+  "info": {
+    "shipping": {
+      "title": "Complimentary Shipping Details",
+      "body": "Orders of $70 or more qualify for complimentary carbon-neutral standard delivery across all regions.",
+      "b1": "Standard delivery: 3–5 business days (Free on orders $70+).",
+      "b2": "Express courier: 1–2 business days with full tracking.",
+      "b3": "Complimentary 30-day returns and size exchanges on unworn pieces."
+    },
+    "mission": {
+      "title": "Our Sustainability Mission",
+      "body": "Every FashionFable garment is knitted from traceable Grade-A Mongolian cashmere, organic combed cotton, and responsibly sourced merino wool.",
+      "b1": "100% traceable natural yarns certified to global animal-welfare standards.",
+      "b2": "Low-impact dye houses recycling 85% of process water.",
+      "b3": "Small-batch production designed to last for decades, never seasons."
+    },
+    "store": {
+      "title": "Find a FashionFable Boutique",
+      "body": "Experience our collections in person with private styling consultations at our flagship ateliers.",
+      "b1": "New York — 142 Mercer Street, SoHo (Mon–Sun, 10am–7pm).",
+      "b2": "Paris — 28 Rue des Francs-Bourgeois, Le Marais (Mon–Sat, 10am–7pm).",
+      "b3": "Ho Chi Minh City — 64 Dong Khoi, District 1 (Daily, 10am–9pm)."
+    },
+    "help": {
+      "title": "Client Concierge & Care",
+      "body": "Our styling and garment-care specialists are available seven days a week for sizing, care, and order assistance.",
+      "b1": "Email: concierge@fashionfable.example",
+      "b2": "Garment Care: Cold hand wash or eco dry clean for featherlight cashmere.",
+      "b3": "Live styling support available Mon–Sun, 9am–8pm EST."
+    },
+    "login": {
+      "title": "Member Sign In",
+      "body": "Access your saved wishlist, order history, and private atelier appointments in this preview experience.",
+      "b1": "Your wishlist and shopping bag sync locally in this browser.",
+      "b2": "Full account authentication is planned for the commerce backend release.",
+      "b3": "Need order help? Reach our Client Concierge anytime."
+    },
+    "signup": {
+      "title": "Create a FashionFable Account",
+      "body": "Join FashionFable Insider for early access to limited One-Off knitwear drops and seasonal archive events.",
+      "b1": "Complimentary express shipping on your first seasonal order.",
+      "b2": "Early 24-hour preview for limited edition One-Off capsules.",
+      "b3": "Subscribe in the footer to receive upcoming atelier invitations."
+    }
+  },
+  "products": {
+    "categories": {
+      "knitwear": "Featherlight Knitwear",
+      "cashmere": "Pure Cashmere",
+      "polo": "Tailored Knit",
+      "essentials": "Everyday Luxury",
+      "limited": "Limited Archive"
+    },
+    "camila-featherlight": {
+      "desc": "Ultralight fine-gauge sweater knitted from sustainably sourced cashmere blend with an effortless ribbed crew neckline."
+    },
+    "aidan-fisherman": {
+      "desc": "Textured heritage fisherman rib sweater spun in soft merino-cashmere for refined warmth and sculptural drape."
+    },
+    "emelie-featherlight": {
+      "desc": "Elevated short-sleeve knit tee with whisper-soft drape, tailored cleanly to layer under outerwear or wear solo."
+    },
+    "shane-cashmere": {
+      "desc": "Signature two-ply Grade-A cashmere crewneck featuring saddle shoulders and enduring cold-weather softness."
+    },
+    "elliot-featherlight-polo": {
+      "desc": "Refined long-sleeve knit polo with an open collar and breathable featherlight finish tailored for modern dressing."
+    },
+    "martine-featherlight": {
+      "desc": "Relaxed button-front cardigan in fine featherlight knit with tonal corozo buttons and gently tapered cuffs."
+    },
+    "pilgrim-rib-crew": {
+      "desc": "Heavyweight organic cotton-cashmere ribbed crew inspired by coastal utility and effortless off-duty styling."
+    },
+    "mercer-knit-polo": {
+      "desc": "Structured polo crafted in breathable mercerized yarn for crisp desk-to-dinner versatility."
+    },
+    "atelier-cashmere-cardigan": {
+      "desc": "Fluid drape cardigan with deep front pockets, designed as a seasonless layering staple."
+    },
+    "solstice-knit-tee": {
+      "desc": "Minimalist fine-knit short-sleeve silhouette knitted seamlessly for second-skin comfort."
+    },
+    "nordic-fisherman-archive": {
+      "desc": "Small-batch numbered fisherman knit crafted from undyed heirloom wool in a relaxed architectural fit."
+    },
+    "marais-cashmere-edition": {
+      "desc": "Limited-run ateliers edition pure cashmere sweater hand-finished with French-linked seams."
+    }
+  }
+}
