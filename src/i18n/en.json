@@ -86,7 +86,7 @@
     "madeTitle": "Made to Order",
     "madeDesc": "Custom-crafted pieces tailored uniquely to your style.",
     "deliveryTitle": "Free Delivery",
-    "deliveryDesc": "Enjoy free shipping on all orders, no minimum required.",
+    "deliveryDesc": "Enjoy free delivery on all orders, no minimum required.",
     "resizeTitle": "Free Re-Sizing",
     "resizeDesc": "Complimentary resizing for the perfect fit, guaranteed."
   },
@@ -103,6 +103,7 @@
     "collectCta": "DISCOVER NOW"
   },
   "footer": {
+    "newsletterTitle": "Newsletter",
     "newsletterHeading": "Are you in the loop?",
     "newsletterDesc": "Enjoy 20% off your first order.",
     "newsletterPlaceholder": "Email address",
@@ -124,10 +125,10 @@
     "purpose": "Purpose",
     "sustainability": "Sustainability",
     "helpHeading": "Help",
-    "getHelp": "Get Help",
+    "getHelp": "Get help",
     "store": "Store",
-    "faqs": "FAQs",
-    "paymentOptions": "Payment Options",
+    "faqs": "FAQ's",
+    "paymentOptions": "Payment Option",
     "copyright": "© 2024 FashionFable. All rights reserved.",
     "credit": "Design inspired by FashionFable Atelier"
   },

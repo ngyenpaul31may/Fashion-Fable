@@ -398,6 +398,22 @@
     });
   }
 
+  function updateShowcaseInkBar() {
+    const tabsWrap = document.querySelector(".showcase-tabs");
+    const activeTab = tabsWrap?.querySelector(".showcase-tab.is-active");
+    if (!tabsWrap || !activeTab || activeTab.offsetWidth <= 0) return;
+
+    tabsWrap.style.setProperty(
+      "--tab-ink-left",
+      `${activeTab.offsetLeft - 2}px`,
+    );
+    tabsWrap.style.setProperty(
+      "--tab-ink-width",
+      `${activeTab.offsetWidth + 4}px`,
+    );
+    tabsWrap.classList.add("has-ink-bar");
+  }
+
   function activateShowcaseTab(tabKey, moveFocus = false) {
     if (!SHOWCASE_TABS[tabKey]) return;
     state.activeTab = tabKey;
@@ -414,6 +430,7 @@
       if (active && moveFocus) tab.focus();
     });
 
+    updateShowcaseInkBar();
     renderFeaturedGrid(true);
   }
 
@@ -1196,9 +1213,51 @@
     sections.forEach((el) => observer.observe(el));
   }
 
+  function initBannerParallax() {
+    const sections = [
+      document.getElementById("new-week"),
+      document.getElementById("mission"),
+    ].filter(Boolean);
+    if (!sections.length) return;
+
+    const motionQuery = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+    let rafId = 0;
+
+    const update = () => {
+      rafId = 0;
+      if (motionQuery?.matches) {
+        sections.forEach((el) => el.style.removeProperty("--parallax-offset"));
+        return;
+      }
+
+      const vh = window.innerHeight || 1;
+      sections.forEach((section) => {
+        const rect = section.getBoundingClientRect();
+        if (rect.bottom <= -100 || rect.top >= vh + 100) return;
+        const denom = vh * 0.5 + rect.height * 0.5 || 1;
+        const raw = (vh * 0.5 - (rect.top + rect.height * 0.5)) / denom;
+        const progress = Math.max(-1, Math.min(1, raw));
+        section.style.setProperty(
+          "--parallax-offset",
+          `${(progress * 72).toFixed(1)}px`,
+        );
+      });
+    };
+
+    const schedule = () => {
+      if (!rafId) rafId = window.requestAnimationFrame(update);
+    };
+
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+    motionQuery?.addEventListener?.("change", schedule);
+    update();
+  }
+
   function renderAllDynamic() {
     renderFeaturedGrid(false);
     renderClassicsGrid();
+    updateShowcaseInkBar();
     updateHeaderBadges();
     renderBag();
     if (state.activeQuickViewId) renderQuickView(state.activeQuickViewId);
@@ -1213,8 +1272,10 @@
     bindOverlays();
     bindNewsletter();
     initScrollReveal();
+    initBannerParallax();
 
     window.addEventListener("fashionfable:langchange", renderAllDynamic);
+    window.addEventListener("resize", updateShowcaseInkBar, { passive: true });
 
     window.FashionFableTheme?.init();
     if (window.FashionFableI18n) {
@@ -1222,6 +1283,9 @@
     } else {
       renderAllDynamic();
     }
+
+    updateShowcaseInkBar();
+    document.fonts?.ready?.then(updateShowcaseInkBar);
   }
 
   document.addEventListener("DOMContentLoaded", bootstrap);
