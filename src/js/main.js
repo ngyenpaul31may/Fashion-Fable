@@ -39,7 +39,7 @@
     "shane-cashmere": {
       id: "shane-cashmere",
       name: "Shane Cashmere",
-      price: 249,
+      price: 219,
       categoryKey: "cashmere",
       image: "assets/images/prod-shane-cashmere.jpg",
     },
@@ -389,9 +389,12 @@
     if (!grid) return;
     grid.innerHTML = "";
 
-    CLASSICS_IDS.forEach((id) => {
+    CLASSICS_IDS.forEach((id, idx) => {
       const product = PRODUCTS[id];
-      if (product) grid.appendChild(buildProductCard(product));
+      if (!product) return;
+      const card = buildProductCard(product);
+      card.style.setProperty("--stagger", String(idx));
+      grid.appendChild(card);
     });
   }
 
