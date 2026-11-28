@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair:opsz,wdth,wght@5..1200,87.5..100,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
@@ -50,7 +50,42 @@
          ===================================================================== -->
     <div class="announcement-bar">
       <div class="container announcement-inner">
-        <div class="announcement-spacer" aria-hidden="true"></div>
+        <div class="announcement-controls">
+          <div
+            class="lang-switcher"
+            role="group"
+            aria-label="Language switcher"
+            data-i18n-aria="nav.langLabel"
+          >
+            <button
+              type="button"
+              class="lang-btn is-active"
+              data-lang-btn="en"
+              aria-pressed="true"
+            >
+              EN
+            </button>
+            <span class="utility-sep" aria-hidden="true">/</span>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang-btn="vi"
+              aria-pressed="false"
+            >
+              VI
+            </button>
+          </div>
+          <span class="utility-sep" aria-hidden="true">|</span>
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="Switch to dark theme"
+          >
+            <span data-theme-label>Dark</span>
+          </button>
+        </div>
 
         <p class="announcement-message">
           <span data-i18n="announcement.text">FREE SHIPPING ON ORDERS $70+</span>
@@ -99,41 +134,6 @@
             data-i18n="announcement.signup"
           >
             Sign up
-          </button>
-
-          <div
-            class="lang-switcher"
-            role="group"
-            aria-label="Language switcher"
-            data-i18n-aria="nav.langLabel"
-          >
-            <button
-              type="button"
-              class="lang-btn is-active"
-              data-lang-btn="en"
-              aria-pressed="true"
-            >
-              EN
-            </button>
-            <span class="utility-sep" aria-hidden="true">/</span>
-            <button
-              type="button"
-              class="lang-btn"
-              data-lang-btn="vi"
-              aria-pressed="false"
-            >
-              VI
-            </button>
-          </div>
-
-          <button
-            type="button"
-            class="theme-toggle"
-            data-theme-toggle
-            aria-pressed="false"
-            aria-label="Switch to dark theme"
-          >
-            <span data-theme-label>Dark</span>
           </button>
         </div>
       </div>
