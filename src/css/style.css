@@ -27,7 +27,7 @@
   --danger: #b42318;
   --success: #166534;
 
-  --font-serif: "Playfair", Georgia, serif;
+  --font-serif: "Noto Serif Display", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
   --max-width: 1320px;
@@ -140,11 +140,11 @@ ul {
 
 .section-heading {
   font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
   font-weight: 800;
-  font-stretch: 87.5%;
-  font-variation-settings: "opsz" 1200, "wdth" 87.5;
-  letter-spacing: -0.025em;
+  font-stretch: 75%;
+  font-variation-settings: "wdth" 75;
+  letter-spacing: -0.02em;
   text-align: center;
   margin-bottom: 36px;
   color: var(--text-primary);
@@ -247,7 +247,8 @@ ul {
   align-items: center;
   gap: 8px;
   font-family: var(--font-serif);
-  font-variation-settings: "opsz" 24, "wdth" 92;
+  font-stretch: 87.5%;
+  font-variation-settings: "wdth" 87.5;
   font-size: 0.72rem;
   color: var(--text-secondary);
 }
@@ -258,7 +259,8 @@ ul {
   justify-content: center;
   gap: 14px;
   font-family: var(--font-serif);
-  font-variation-settings: "opsz" 24, "wdth" 92;
+  font-stretch: 87.5%;
+  font-variation-settings: "wdth" 87.5;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -269,7 +271,8 @@ ul {
 
 .announcement-details-btn {
   font-family: var(--font-serif);
-  font-variation-settings: "opsz" 24, "wdth" 92;
+  font-stretch: 87.5%;
+  font-variation-settings: "wdth" 87.5;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -289,7 +292,8 @@ ul {
   align-items: center;
   gap: 10px;
   font-family: var(--font-serif);
-  font-variation-settings: "opsz" 24, "wdth" 92;
+  font-stretch: 87.5%;
+  font-variation-settings: "wdth" 87.5;
   font-size: 0.74rem;
   font-weight: 600;
   color: var(--text-primary);
@@ -389,8 +393,8 @@ ul {
   font-family: var(--font-serif);
   font-size: 0.78rem;
   font-weight: 500;
-  font-stretch: 92%;
-  font-variation-settings: "opsz" 24, "wdth" 92;
+  font-stretch: 87.5%;
+  font-variation-settings: "wdth" 87.5;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #ffffff;
@@ -409,16 +413,14 @@ ul {
 .brand-wordmark {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: 1.54rem;
+  font-size: 1.62rem;
   font-weight: 800;
-  font-stretch: 87.5%;
-  font-variation-settings: "opsz" 1200, "wdth" 87.5;
-  letter-spacing: -0.04em;
+  font-stretch: 62.5%;
+  font-variation-settings: "wdth" 62.5;
+  letter-spacing: -0.02em;
   color: #faf8f0;
   line-height: 1;
   white-space: nowrap;
-  transform: scaleY(1.12);
-  transform-origin: center;
 }
 
 .navbar-right {
@@ -690,16 +692,14 @@ ul {
 .hero-wordmark {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: clamp(2.8rem, min(23.6vw, 42svh), 28rem);
-  font-weight: 800;
-  font-stretch: 87.5%;
-  font-variation-settings: "opsz" 1200, "wdth" 87.5;
-  line-height: 0.84;
-  letter-spacing: -0.045em;
+  font-size: clamp(2.8rem, min(20.2vw, 38svh), 24rem);
+  font-weight: 900;
+  font-stretch: 62.5%;
+  font-variation-settings: "wdth" 62.5;
+  line-height: 0.88;
+  letter-spacing: -0.025em;
   color: #faf8f0;
   text-shadow: 0 2px 18px rgba(0, 0, 0, 0.16);
-  transform: scaleY(1.22);
-  transform-origin: center top;
   white-space: nowrap;
   user-select: none;
 }
@@ -810,8 +810,8 @@ ul {
   position: relative;
   padding: 6px 2px 10px;
   font-family: var(--font-serif);
-  font-stretch: 87.5%;
-  font-variation-settings: "opsz" 1200, "wdth" 87.5;
+  font-stretch: 75%;
+  font-variation-settings: "wdth" 75;
   font-size: clamp(1.35rem, 2.3vw, 1.85rem);
   font-weight: 700;
   color: var(--text-muted);
