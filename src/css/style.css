@@ -685,14 +685,17 @@ ul {
 .hero-wordmark-wrap {
   width: 100%;
   max-width: none;
-  padding: 0 2vw;
+  padding: 0;
   margin-top: clamp(4px, 1.5vh, 18px);
+  container-type: inline-size;
+  text-align: center;
 }
 
 .hero-wordmark {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: clamp(2.8rem, min(20.2vw, 38svh), 24rem);
+  font-size: clamp(2.4rem, min(17.6vw, 36svh), 24rem);
+  font-size: clamp(2.4rem, min(17.6cqi, 36svh), 24rem);
   font-weight: 900;
   font-stretch: 62.5%;
   font-variation-settings: "wdth" 62.5;
