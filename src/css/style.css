@@ -270,12 +270,10 @@ ul {
   justify-self: start;
   display: inline-flex;
   align-items: center;
-  gap: 16px;
-  font-family: var(--font-serif);
-  font-stretch: 87.5%;
-  font-variation-settings: "wdth" 87.5;
-  font-size: 0.74rem;
-  font-weight: 600;
+  gap: 20px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
   color: var(--text-primary);
 }
 
@@ -283,25 +281,21 @@ ul {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
-  font-family: var(--font-serif);
-  font-stretch: 87.5%;
-  font-variation-settings: "wdth" 87.5;
-  font-size: 0.72rem;
+  gap: 12px;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--text-primary);
   white-space: nowrap;
 }
 
 .announcement-details-btn {
-  font-family: var(--font-serif);
-  font-stretch: 87.5%;
-  font-variation-settings: "wdth" 87.5;
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--text-primary);
   text-decoration: underline;
@@ -317,11 +311,9 @@ ul {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-serif);
-  font-stretch: 87.5%;
-  font-variation-settings: "wdth" 87.5;
-  font-size: 0.74rem;
-  font-weight: 600;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
   color: var(--text-primary);
 }
 
@@ -333,7 +325,7 @@ ul {
 .utility-link-icon {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
 }
 
 .utility-link-icon svg {
@@ -345,7 +337,7 @@ ul {
 }
 
 .utility-sep {
-  opacity: 0.45;
+  opacity: 0.35;
   font-weight: 400;
   user-select: none;
 }
@@ -357,10 +349,10 @@ ul {
 }
 
 .lang-btn {
-  font-family: var(--font-serif);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: var(--text-muted);
   transition: color var(--transition);
 }
@@ -376,8 +368,8 @@ ul {
 }
 
 .theme-toggle {
-  font-family: var(--font-serif);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   color: var(--text-secondary);
